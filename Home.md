@@ -12,7 +12,7 @@ Over the next few months, I built all sorts of different reports to allow planni
 
 MSF2CSV continues to thrive as the engine under the hood of the MSF RosterBot. 
 
-# MSF RosterBot
+# The Future / MSF RosterBot
 
 In January 2024, I began to build a Discord interface which would allow alliance leaders and captains to manage their Alliances and allow alliance members to request and share these reports from the comfort of Discord.
 
