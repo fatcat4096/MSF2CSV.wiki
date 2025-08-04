@@ -1,4 +1,4 @@
-<img width="1360" height="480" alt="RosterBot Banner" src="https://github.com/user-attachments/assets/c62ebd43-45ee-43ec-804e-caecbe24bc56" />
+<img width="1360" height="240" alt="RosterBot Banner" src="https://github.com/user-attachments/assets/c62ebd43-45ee-43ec-804e-caecbe24bc56" />
 
 Welcome to the MSF RosterBot wiki!
 
