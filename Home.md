@@ -1,4 +1,6 @@
-Welcome to the MSF2CSV / MSF RosterBot wiki!
+<img width="1360" height="480" alt="RosterBot Banner" src="https://github.com/user-attachments/assets/c62ebd43-45ee-43ec-804e-caecbe24bc56" />
+
+Welcome to the MSF RosterBot wiki!
 
 MSF RosterBot is a Discord Bot that uses MSF2CSV to collect your Alliance's roster information from the MarvelStrikeForce.com website and presents it in useful and easily readable form within Discord. Output formats available include CSV files, HTML files, and PNG images that are easily shared within Discord.
 
