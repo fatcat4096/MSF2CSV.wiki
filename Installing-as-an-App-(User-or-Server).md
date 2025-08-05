@@ -6,7 +6,7 @@ Any user can add MSF RosterBot to their own App Integrations (My Apps). Click on
 
 If you administer a Discord Server, another option is to install MSF RosterBot as an App Integration onto your server.
 
-With the bot installed as an App Integration on your server:
+With MSF RosterBot installed as an App Integration on your server:
 * your server users can use **/roster** and **/alliance** commands where slash commands are allowed
 * **MSF RosterBot** will NOT be added as a user to your server and
 * A custom Role will NOT be created for **MSF RosterBot**
