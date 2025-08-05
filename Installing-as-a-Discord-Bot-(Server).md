@@ -7,11 +7,11 @@ With the bot installed on your server:
 
 The main advantage to installing as a traditional bot is that you will be able to use **/alliance set_default** on threads/channels to make it easier for less tech-savvy teammates.
 
-# Installing as a Discord Bot - Direct Link
+## Installing as a Discord Bot - Direct Link
 
 The easiest and most direct way to install MSF RosterBot is by clicking on the [**LINK HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894&permissions=274877958144&integration_type=0&scope=bot) to begin the install process.
 
-# Installing as a Discord Bot - "ADD BOT" Links
+## Installing as a Discord Bot - "ADD BOT" Links
 
 Most MSF RosterBot messages include links at the bottom which allow installation of the bot.
 
@@ -19,7 +19,7 @@ Most MSF RosterBot messages include links at the bottom which allow installation
 
 Click on "**ADD BOT**" to begin the install process.
 
-# Installing as a Discord Bot - /Invite Command
+## Installing as a Discord Bot - /Invite Command
 
 Using **/invite** will cause MSF RosterBot to send you a private message with an install link.
 
@@ -27,7 +27,7 @@ Using **/invite** will cause MSF RosterBot to send you a private message with an
 
 Click on **CLICK HERE** to begin the install process.
 
-# Install Process
+## Install Process
 
 <img width="384" height="523" alt="image" src="https://github.com/user-attachments/assets/80b7795d-8ed0-41b0-9b2a-bce724377e96" />
 
