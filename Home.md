@@ -10,17 +10,17 @@ MSF RosterBot is a Discord Bot that can collect your Alliance's roster informati
 
 I've written several guides that each address a different need. 
 
-* [Help Me INSTALL MSF RosterBot](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
+* [**Help Me Install MSF RosterBot**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
   * Installing on a Server
   * Installing in My Apps
 
-* [Help me USEMSF RosterBot](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Use-MSF-RosterBot)
+* [**Help me Use MSF RosterBot**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Use-MSF-RosterBot)
   * Link your roster (image)
   * Configuring Strike Teams
   * Helping Your Teammates
 
-* [/Roster Commands](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
-* [/Alliance Commands](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
+* [**/Roster Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
+* [**/Alliance Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
 
 # The History: From CSV to RosterBot:
 
