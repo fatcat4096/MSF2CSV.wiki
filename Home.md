@@ -2,22 +2,40 @@
 
 Welcome to the MSF RosterBot wiki!
 
-MSF RosterBot is a Discord Bot that uses MSF2CSV to collect your Alliance's roster information from the MarvelStrikeForce.com website and presents it in useful and easily readable form within Discord. Output formats available include CSV files, HTML files, and PNG images that are easily shared within Discord.
+# MSF RosterBot
 
-# History / MSF2CSV:
+MSF RosterBot is a Discord Bot that can collect your Alliance's roster information from the MarvelStrikeForce.com website and present it in useful and easily readable form within Discord. Output formats available include CSV files, HTML files, and PNG images that are easily shared within Discord.
 
-The Marvel Strike Force website used to provide a CSV download option which made it easy to load up full roster stats for everyone in the alliance. Alliance leaders frequently used this information to manage their alliances and plan raids and wars. In June 2023, this feature was removed during a website "upgrade". We assumed it was a temporary issue, but they have never addressed the issue and have still not replaced the feature. 
+# Where to Begin
 
-After waiting for two months, I realized that I would likely be waiting a long time and began working to remedy the situation. Initially, I built routines to recreate the original CSV file. Once that was complete, I realized that I might as well automate the lengthy analysis I used to perform manually in spreadsheets and with pivot tables.
+I've written several guides that each address a different need. 
 
-Over the next few months, I built all sorts of different reports to allow planning for and provide insight into progress in Gamma Raids, Incursion Raids, Dark Dimension 6, etc. The HTML files it could generate became more and more detailed and feature-rich, but unfortunately, they weren't easily shared within Discord, where the bulk of game planning and discussion took place.
+[Help Me Install RosterBot](http://docs.hhvm.com/hhvm/installation/introduction)
+Installing on a Server
+Installing in My Apps
 
-MSF2CSV continues to thrive as the engine under the hood of the MSF RosterBot. 
+[Help me Use RosterBot](http://docs.hhvm.com/hhvm/installation/introduction)
 
-# The Future / MSF RosterBot:
+Link your roster (image)
+Setting Up Your Alliance - Configuring Strike Teams
+Helping Your Teammates
 
-In January 2024, I began to build a Discord interface which would allow alliance leaders and captains to manage their Alliances and allow alliance members to request and share these reports from the comfort of Discord.
+[/Roster Commands](http://docs.hhvm.com/hhvm/installation/introduction)
 
-Rough commands have been slowly fleshed out, access controls have been added, and the backend database has been slowly built up with alliances, members, and rights. 
+[/Alliance Commands](http://docs.hhvm.com/hhvm/installation/introduction)
 
-This project is still in active development. This Wiki is an attempt to document the MSF RosterBot commands, describe the available options, and explain how to use it most effectively.  
+# History / MSF2CSV to MSF RosterBot:
+
+How did we get here?
+
+The Marvel Strike Force website used to provide a CSV download option which provided full roster stats for everyone in the alliance. Alliance leaders used this information to manage their alliances and plan for raid and wars. In June 2023, this feature was removed during a website "upgrade". 
+
+After waiting two months, I realized it wasn't coming back and began working to fix the situation. Initially, I built MSF2CSV to scrape the website and output the original CSV file. Soon, I decided to automate the analysis I used to do manually in spreadsheets with pivot tables.
+
+In the first six months, I built detailed, colorful reports to plan for and provide insight into Gamma Raids, Incursion Raids, Dark Dimension 6, etc. Unfortunately, the HTML files it made weren't easily shared within Discord, where game planning and discussion took place.
+
+In January 2024, I started building a Discord bot which allowed leaders and captains to request and share these reports from Discord. It has changed significantly since the original implementation -- shifting from web scraping to CSVs to MSF API calls for data. After 18 months of consistent development, I publicly released MSF RosterBot on July 30th, 2025. 
+
+# Author
+Email: [michael@uw.edu](mailto:michael@uw.edu)
+GitHub: https://github.com/fatcat4096
