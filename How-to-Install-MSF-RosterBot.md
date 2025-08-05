@@ -19,27 +19,6 @@ There is no harm in installing MSF RosterBot in multiple locations. For example,
 
 
 
-# Installing as a Discord Bot (Server Based)
-
-# Installing as an App Integration (Server Based)
-
-If you administer a Discord Server, another option is to install MSF RosterBot as an App Integration onto your server.
-
-### Doing this means:
-* your server users can use **/roster** and **/alliance** where slash commands are allowed
-* the Bot will NOT be added as a user to your server and
-* no custom Role will be added for the MSF RosterBot
-
-The main disadvantage to installing as an app integration is that your users will not be able to use **/set_default** on threads/channels to make it easier for less tech-savvy teammates.
-
-
-
-# Installing as an App Integration (User Based)
-
-Any user can add MSF RosterBot to their own App Integrations (My Apps). Click on **Add to My Apps** to begin this process. Once installed, you will be able to use **/roster** and **/alliance** commands on any server, in any channel or thread that supports slash commands, as well as in Private/Direct Messages.
-
-
-
 
 ### **MSFRosterBot Logo or Name**
 
