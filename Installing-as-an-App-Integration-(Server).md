@@ -15,11 +15,11 @@ App Integration installation is done from the MSF RosterBot bio. To view this, c
 
 Inside the bio, click on **+ Add App**:
 
-> <img width="655" height="635" alt="image" src="https://github.com/user-attachments/assets/8cc7cf58-9f9e-4061-8e76-983c6735897a" />
+> <img width="328" height="318" alt="image" src="https://github.com/user-attachments/assets/8cc7cf58-9f9e-4061-8e76-983c6735897a" />
 
 Click on **Add to My Apps** for a user-based installation, or **Add to Server** if you want to add the App Integration to a server you administer.
 
-> <img width="915" height="283" alt="image" src="https://github.com/user-attachments/assets/cf3b3a8e-6a99-4faa-b440-5dad3835a9c5" />
+> <img width="458" height="142" alt="image" src="https://github.com/user-attachments/assets/cf3b3a8e-6a99-4faa-b440-5dad3835a9c5" />
 
 Once installation is complete, you'll be able to use **/roster** and **/alliance** commands:
 * user-based -- anywhere in Discord (channels, threads, and Private/Direct Messages) or
