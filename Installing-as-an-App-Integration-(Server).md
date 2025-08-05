@@ -17,7 +17,9 @@ Inside the bio, click on **+ Add App**:
 
 > <img width="328" height="318" alt="image" src="https://github.com/user-attachments/assets/8cc7cf58-9f9e-4061-8e76-983c6735897a" />
 
-Click on **Add to My Apps** for a user-based installation, or **Add to Server** if you want to add the App Integration to a server you administer.
+Click on:
+* **Add to My Apps** for a **user-based installation** or
+* **Add to Server** to add the App Integration to a server you administer.
 
 > <img width="458" height="142" alt="image" src="https://github.com/user-attachments/assets/cf3b3a8e-6a99-4faa-b440-5dad3835a9c5" />
 
