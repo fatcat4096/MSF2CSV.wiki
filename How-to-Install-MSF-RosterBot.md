@@ -2,7 +2,7 @@ There are several ways to start the install process.
 
 * **Direct Link** - Click [HERE](https://discord.com/oauth2/authorize?client_id=1155238921345695894) to begin the installation.
 
-* **/invite** - If use use **/invite** on a server where MSF RosterBot is installed, the bot will send you a private message with an install link.
+* **/invite** - This command will cause the MSF RosterBot to send you a private message with an install link.
 
 <img width="828" height="241" alt="image" src="https://github.com/user-attachments/assets/69ca7f71-6396-4805-b886-ea2a9a693af3" />
 
