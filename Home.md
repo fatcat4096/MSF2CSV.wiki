@@ -12,7 +12,7 @@ I've written several guides that each address a different need.
 
 * [**Help Me Install MSF RosterBot**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
   * [Installing as a Discord Bot (Server)](https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-a-Discord-Bot-(Server))
-  * Installing in My Apps
+  * [Installing as an App (User or Server)](https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-an-App-(User-or-Server))
 
 * [**Help me Use MSF RosterBot**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Use-MSF-RosterBot)
   * Link your roster (image)
