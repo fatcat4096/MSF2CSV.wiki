@@ -8,7 +8,7 @@ How you start the install depends upon HOW and WHERE you are going to install MS
 * **Server Based** installs make MSF RosterBot commands available to everyone on the server.
 * **User Based** installs only give YOU access, but allow using MSF RosterBot commands everywhere in Discord.
 
-There is no harm in installing MSF RosterBot in multiple locations. Recommended best practice is to install the Discord Bot on your Discord server, and the App Integration in My Apps for greatest flexibility. 
+**Note:** There is no harm in installing MSF RosterBot in multiple locations. Recommended best practice is to install the Discord Bot on your Discord server, and the App Integration in My Apps for greatest flexibility. 
 
 ## Installation Guides
 * [**Installing as a Discord Bot** *(Server Based)*](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot/installing-as-a-discord-bot-server-based)
