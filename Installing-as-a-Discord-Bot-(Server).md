@@ -9,7 +9,7 @@ The main advantage to installing as a traditional bot is that you will be able t
 
 ## Installing as a Discord Bot - Direct Link
 
-The easiest and most direct way to install the MSF RosterBot is by clicking on the [**DIRECT LINK HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894&permissions=274877958144&integration_type=0&scope=bot).
+The easiest and most direct way to install MSF RosterBot is by clicking on the [**LINK HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894&permissions=274877958144&integration_type=0&scope=bot) to begin the install process.
 
 ## Installing as a Discord Bot - "ADD BOT" Links
 
@@ -17,7 +17,7 @@ Most MSF RosterBot messages include links at the bottom which allow installation
 
 > <img width="245" height="101" alt="image" src="https://github.com/user-attachments/assets/808c8e2f-a1a1-43bc-9ddd-2bdbedc174e1" />
 
-Click on "**ADD BOT**" to begin the installation process.
+Click on "**ADD BOT**" to begin the install process.
 
 ## Installing as a Discord Bot - /Invite Command
 
@@ -26,4 +26,12 @@ Using **/invite** will cause MSF RosterBot to send you a private message with an
 > <img width="828" height="241" alt="image" src="https://github.com/user-attachments/assets/69ca7f71-6396-4805-b886-ea2a9a693af3" />
 
 Click on **CLICK HERE** to begin the install process.
+
+## Install Process
+
+<img width="424" height="479" alt="image" src="https://github.com/user-attachments/assets/22d5ae82-46ac-40b9-b140-d95fe84c2de9" />
+
+<img width="576" height="785" alt="image" src="https://github.com/user-attachments/assets/80b7795d-8ed0-41b0-9b2a-bce724377e96" />
+
+Select the correct server from the drop-down list and then click on **Authorize** to complete the install.
 
