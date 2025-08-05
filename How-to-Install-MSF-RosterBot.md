@@ -1,20 +1,74 @@
-## Starting the Install
+# Starting the Install
 
-There are several ways to start the install process. 
+How you start the install depends upon HOW and WHERE you are going to install MSF RosterBot. 
 
-***
+## Installation Methods:
+* Discord Bot installation allows full access to all MSF RosterBot commands and features.
+* App Integration allows access to most, but not all features (**/set_default** is limited, for example).
 
-### Direct Link
+## Installation Location:
+* Server Based installations have the advantage of making the MSF RosterBot commands available to everyone on the server.
+* User Based installation will only allow you to access to MSF RosterBot commands, but will allow you to do so everywhere in Discord.
 
-Click [HERE](https://discord.com/oauth2/authorize?client_id=1155238921345695894) to begin the install process.
+There is no harm in installing MSF RosterBot in multiple locations. For example, I have the Discord Bot installed on my Discord servers and App Integration installed on my own Discord account in My Apps. 
 
-### /invite Command
+## Installation Guides
+* [**Installing as a Discord Bot** *(Server Based)*](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot/installing-as-a-discord-bot-server-based)
+* [**Installing as an App Integration** *(Server Based)*](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot/installing-as-an-app-integration-server-based)
+* [**Installing as an App Integration** *(User Based)*](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot/installing-as-an-app-integration-user-based-1)
 
-Using **/invite** will cause the MSF RosterBot to send you a private message with an install link.
+
+
+# Installing as a Discord Bot (Server Based)
+
+If you administer a Discord Server, you can install MSF RosterBot as a traditional bot onto your server.
+
+### Doing this means:
+* your server users can use **/roster** and **/alliance** where slash commands are allowed
+* MSF RosterBot will be added as a user to your server and
+* a custom Role will be defined for MSF RosterBot
+
+The main advantage to installing as a traditional bot is that you will be able to use **/alliance set_default** on threads/channels to make it easier for less tech-savvy teammates.
+
+## Installing as a Discord Bot - Direct Link
+
+The easiest and most direct way to install the MSF RosterBot is by clicking on the [**DIRECT LINK HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894&permissions=274877958144&integration_type=0&scope=bot).
+
+## Installing as a Discord Bot - "ADD BOT" Links
+
+Most MSF RosterBot messages include links at the bottom which allow installation of the bot.
+
+> <img width="245" height="101" alt="image" src="https://github.com/user-attachments/assets/808c8e2f-a1a1-43bc-9ddd-2bdbedc174e1" />
+
+Click on "**ADD BOT**" to begin the installation process.
+
+## Installing as a Discord Bot - /Invite Command
+
+Using **/invite** will cause MSF RosterBot to send you a private message with an install link.
 
 > <img width="828" height="241" alt="image" src="https://github.com/user-attachments/assets/69ca7f71-6396-4805-b886-ea2a9a693af3" />
 
 Click on **CLICK HERE** to begin the install process.
+
+# Installing as an App Integration (Server Based)
+
+If you administer a Discord Server, another option is to install MSF RosterBot as an App Integration onto your server.
+
+### Doing this means:
+* your server users can use **/roster** and **/alliance** where slash commands are allowed
+* the Bot will NOT be added as a user to your server and
+* no custom Role will be added for the MSF RosterBot
+
+The main disadvantage to installing as an app integration is that your users will not be able to use **/set_default** on threads/channels to make it easier for less tech-savvy teammates.
+
+
+
+# Installing as an App Integration (User Based)
+
+Any user can add MSF RosterBot to their own App Integrations (My Apps). Click on **Add to My Apps** to begin this process. Once installed, you will be able to use **/roster** and **/alliance** commands on any server, in any channel or thread that supports slash commands, as well as in Private/Direct Messages.
+
+
+
 
 ### **MSFRosterBot Logo or Name**
 
@@ -26,11 +80,6 @@ Click on either to show the MSF RosterBot bio. Click on **+ Add App** to begin t
 
 ### **ADD BOT** Link Under each Report
 
-More RosterBot messages include links at the bottom which allow installation of the RosterBot.
-
-> <img width="245" height="101" alt="image" src="https://github.com/user-attachments/assets/808c8e2f-a1a1-43bc-9ddd-2bdbedc174e1" />
-
-Click on **ADD BOT** to begin the installation process.
 
 ***
 
