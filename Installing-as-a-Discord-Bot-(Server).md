@@ -15,7 +15,7 @@ The easiest and most direct way to install the MSF RosterBot is by clicking on t
 
 Most MSF RosterBot messages include links at the bottom which allow installation of the bot.
 
-<center><img width="245" height="101" alt="image" src="https://github.com/user-attachments/assets/808c8e2f-a1a1-43bc-9ddd-2bdbedc174e1" /></center>
+> <img width="245" height="101" alt="image" src="https://github.com/user-attachments/assets/808c8e2f-a1a1-43bc-9ddd-2bdbedc174e1" />
 
 Click on "**ADD BOT**" to begin the installation process.
 
