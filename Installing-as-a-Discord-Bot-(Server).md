@@ -29,11 +29,11 @@ Click on **CLICK HERE** to begin the install process.
 
 ## Install Process
 
-<img width="576" height="785" alt="image" src="https://github.com/user-attachments/assets/80b7795d-8ed0-41b0-9b2a-bce724377e96" />
+<img width="576" height="600" alt="image" src="https://github.com/user-attachments/assets/80b7795d-8ed0-41b0-9b2a-bce724377e96" />
 
 Select the correct server from the drop-down list and then click on **Continue** to see the list of requested rights.
 
-<img width="631" height="934" alt="image" src="https://github.com/user-attachments/assets/99e0d454-f08e-4329-b52a-a6844e0ba0a7" />
+<img width="631" height="600" alt="image" src="https://github.com/user-attachments/assets/99e0d454-f08e-4329-b52a-a6844e0ba0a7" />
 
 Click on Authorize to complete the Installation process.
 
