@@ -1,4 +1,4 @@
-# Starting the Install
+## Starting the Install
 
 There are several ways to start the install process. 
 
@@ -34,7 +34,7 @@ Click on **ADD BOT** to begin the installation process.
 
 ***
 
-# Where are You Installing RosterBot?
+## Where are You Installing RosterBot?
 
 <img width="609" height="170" alt="image" src="https://github.com/user-attachments/assets/a22394eb-af72-4942-89f3-4e5e5e4d6392" />
 
@@ -44,7 +44,7 @@ If you administer a Discord Server, you can also install the MSF RosterBot direc
 
 ***
 
-# Installing in My Apps
+## Installing in My Apps
 
 Once you click on **Add to My Apps*, the RosterBot will display a confirmation screen asking you to Authorize installation.
 
@@ -68,7 +68,7 @@ Clicking on **Use Apps** brings up a menu with icons for each app you have insta
 
 ***
 
-# Add to Server
+## Add to Discord Server
 
 If you administer a Discord Server, you can add the MSF RosterBot directly to your server. Clicking on **Add to My Apps** will begin the process. 
 
