@@ -21,4 +21,6 @@ Click on **Add to My Apps** for a user-based installation, or **Add to Server** 
 
 > <img width="915" height="283" alt="image" src="https://github.com/user-attachments/assets/cf3b3a8e-6a99-4faa-b440-5dad3835a9c5" />
 
-Once installation is complete, you'll be able to use **/roster** and **/alliance** commands anywhere in Discord (user-based) or anywhere on the server (sever-based).
+Once installation is complete, you'll be able to use **/roster** and **/alliance** commands:
+* user-based -- anywhere in Discord (channels, threads, and Private/Direct Messages) or
+* server-based -- anywhere on the server that slash commands are allowed
