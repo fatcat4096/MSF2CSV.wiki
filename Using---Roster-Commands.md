@@ -2,9 +2,7 @@
 
 **/roster** is the defacto workhouse for MSF RosterBot.
 
-These commands can be used by anyone with access to MSF RosterBot. The only requirement is that MSF RosterBot knows which Alliance you are requesting a **/roster** report for.
-
-To find a valid alliance, MSF RosterBot looks for:
+These commands can be used by anyone with access to MSF RosterBot. The only requirement is that MSF RosterBot knows *which* Alliance you are requesting a **/roster** report for. To find a valid alliance, MSF RosterBot looks for:
 * a Default Alliance assigned to the channel/thread
 * a Default Alliance assigned to your Discord ID
 * any linked Alliances that you added using **/alliance link**
