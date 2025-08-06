@@ -19,8 +19,8 @@ I've written several guides that each address different needs.
   * Configuring Strike Teams
   * Helping Your Teammates
 
-* [**/Roster Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands)
-* [**/Alliance Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/Using---Alliance-Commands)
+* [**Using /roster Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands)
+* [**Using /alliance Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/Using---Alliance-Commands)
 
 <img width="1250" height="300" alt="image" src="https://github.com/user-attachments/assets/9a5dedbb-9fd6-465d-bdbd-c68abb235a44" />
 
