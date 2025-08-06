@@ -1,19 +1,17 @@
 *MSF RosterBot*
-====================
-.Main 1
+
+. link:./subitem1[How to Install MSF RosterBot]
+. link:./subitem1[How to Use MSF RosterBot]
+./roster Commands
 [%collapsible]
 ====
-. link:./subitem1[Subitem 1]
-. link:./subitem2[Subitem 2]
+. link:./subitem1[Help]
+. link:./subitem2[Refresh]
+. link:./subitem3[All Chars]
+. link:./subitem4[Refresh]
 ====
-.Main 2
+./alliance Commands
 [%collapsible]
 ====
 . link:./Technical-documentation[Subitem 3]
 . link:./User-manual[Subitem 4]
-
-
-[Subitem 1]: https://github.com/myproject/wiki/Home
-[Subitem 2]: https://github.com/myproject/wiki/Technical-documentation
-[Subitem 3]: https://github.com/myproject/wiki/User-manual
-[Subitem 4]: https://github.com/myproject/wiki/User-manual
