@@ -1,6 +1,10 @@
 ## App Integration on a User
 
-Any user can add MSF RosterBot to their own App Integrations (My Apps). The main advantage of a User-Based installation is **/roster** and **/alliance** commands will be available on any server, in any channel or thread that supports slash commands, as well as in Private/Direct Messages.
+Any user can add MSF RosterBot to their own App Integrations *(My Apps)*.
+
+The main advantage of a User-Based installation is **/roster** and **/alliance** commands will be available on ANY server, in any channel or thread, as well as in Private/Direct Messages.
+
+If a channel or thread does not support slash commands, your output will be displayed in an ephemeral message (visible to you only).
 
 ## App Integration on a Server
 
