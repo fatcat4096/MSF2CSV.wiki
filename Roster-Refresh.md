@@ -13,7 +13,7 @@ This command requests fresh roster data for all alliance members from Marvel Str
 * **Show ONLY summary** -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD. This option is used for 
 
 **Example of Show OLD entries:**
-> <img width="330" height="539" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" />
+> <img width="330" height="584" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" />
 
 **Example of Show ONLY summary:**
 > <img width="303" height="118" alt="image" src="https://github.com/user-attachments/assets/94792539-bcd8-4346-91e0-2c46acb5e1e8" />
