@@ -1,4 +1,4 @@
-MSF RosterBot
+*MSF RosterBot*
 ====================
 .Main 1
 [%collapsible]
