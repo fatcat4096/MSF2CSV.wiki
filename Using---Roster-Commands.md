@@ -3,7 +3,7 @@
 **/roster** is the defacto workhouse for MSF RosterBot. 
 
 ## General Commands
-* **/roster help** -- Displays all commands in the /roster module
+* [**/roster help**](https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands) -- Displays all commands in the /roster module
 * [**/roster refresh**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh) -- Request fresh info. Automatic if > 24 h old
 
 ## General Reports
