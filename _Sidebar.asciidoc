@@ -1,3 +1,5 @@
+. link:.Home[Home]
+
 .Main 1
 [%collapsible]
 ====
@@ -7,8 +9,8 @@
 .Main 2
 [%collapsible]
 ====
-. link:./subitem3[Subitem 3]
-. link:./subitem4[Subitem 4]
+. link:./Technical-documentation[Subitem 3]
+. link:./User-manual[Subitem 4]
 
 
 [Subitem 1]: https://github.com/myproject/wiki/Home
