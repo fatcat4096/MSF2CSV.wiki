@@ -35,5 +35,5 @@ In the first six months, I built detailed, colorful reports to plan for and prov
 In January 2024, I started building a Discord bot which allowed leaders and captains to request and share these reports from Discord. It has changed significantly since the original implementation -- shifting from web scraping to CSVs to MSF API calls for data. After 18 months of consistent development, I publicly released MSF RosterBot on July 30th, 2025. 
 
 # Author
-**Email:** [michael@uw.edu](mailto:michael@uw.edu)
-**GitHub:** [https://github.com/fatcat4096](https://github.com/fatcat4096)
+* **Email:** [michael@uw.edu](mailto:michael@uw.edu)
+* **GitHub:** [https://github.com/fatcat4096](https://github.com/fatcat4096)
