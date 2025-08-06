@@ -8,9 +8,9 @@ This command requests fresh roster data for all alliance members from Marvel Str
 ## OPTIONAL ARGUMENTS:
 
 ### **show_old:**
- * Remove OLD entries (Default) -- Only show changed entries. Players with OLD data are removed from the Refresh Summary after refresh is complete.
- * Show OLD entries -- Refresh Summary includes all player statuses: NEW, OLD, and UPD.
- * Show ONLY summary -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD. This option is used for 
+* Remove OLD entries (Default) -- Only show changed entries. Players with OLD data are removed from the Refresh Summary after refresh is complete.
+* Show OLD entries -- Refresh Summary includes all player statuses: NEW, OLD, and UPD.
+* Show ONLY summary -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD. This option is used for 
 
 **Example of only summary:**
 > <img width="296" height="149" alt="image" src="https://github.com/user-attachments/assets/d9bbe65f-306f-40f5-ae31-7d79dd60913e" />
