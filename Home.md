@@ -22,7 +22,7 @@ I've written several guides that each address different needs.
 * [**/Roster Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
 * [**/Alliance Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
 
-<img width="1250" height="359" alt="image" src="https://github.com/user-attachments/assets/9a5dedbb-9fd6-465d-bdbd-c68abb235a44" />
+<img width="1250" height="300" alt="image" src="https://github.com/user-attachments/assets/9a5dedbb-9fd6-465d-bdbd-c68abb235a44" />
 
 # The History: From CSV to RosterBot
 
