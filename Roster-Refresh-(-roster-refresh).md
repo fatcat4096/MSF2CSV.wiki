@@ -1,11 +1,11 @@
-# /roster refresh
+#  /roster refresh
 
 This command requests fresh roster data for all alliance members from Marvel Strike Force servers.
 
 **Example Output:**
 > <img width="332" height="609" alt="image" src="https://github.com/user-attachments/assets/35d6be5a-9091-4c6b-b8bb-5e56a498f964" />
 
-## OPTIONAL ARGUMENTS:
+== OPTIONAL ARGUMENTS:==
 
 ### show_old:
 * Remove OLD entries (Default) -- Only show changed entries. Players with OLD data are removed from the Refresh Summary after refresh is complete.
