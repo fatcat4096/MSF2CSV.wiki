@@ -7,7 +7,7 @@
 
 == https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Use-MSF-RosterBot[How to Use MSF RosterBot]
 
-== https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands[Using Roster Commands]
+.link:https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands[Using Roster Commands]
 [%collapsible]
 ====
 . https://github.com/fatcat4096/MSF2CSV/wiki/Roster-All-Chars[Roster All Chars]
