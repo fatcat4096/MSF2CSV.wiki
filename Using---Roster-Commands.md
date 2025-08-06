@@ -4,7 +4,7 @@
 
 ## General Commands
 * [**/roster help**](https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands) -- Displays all commands in the /roster module
-* [**/roster refresh**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh) -- Request fresh info. Automatic if > 24 h old
+* [**/roster refresh**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh) -- Request fresh info. Automatic if data is older than 24 hours
 
 ## General Reports
 * [**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) - High level alliance overview
