@@ -4,25 +4,25 @@
 
 ## General Commands
 * **/roster help** -- Displays all commands in the /roster module
-* **/roster refresh** -- Request fresh info. Automatic if > 24 h old
+* [**/roster refresh**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh) -- Request fresh info. Automatic if > 24 h old
 
 ## General Reports
-* **/roster alliance_info** - High level alliance overview
-* **/roster analysis** - Detailed roster analysis
-* **/roster summary** - Team Power Summary
-* **/roster teams** - Meta Teams report
-* **/roster by_char** - Ad hoc queries for individual characters
-* **/roster by_trait** - Ad hoc queries for characters by traits
+* [**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) - High level alliance overview
+* [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis) - Detailed roster analysis
+* [**/roster summary**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Summary) - Team Power Summary
+* [**/roster teams**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Teams) - Meta Teams report
+* [**/roster by_char**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char) - Ad hoc queries for individual characters
+* [**/roster by_trait**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Trait) - Ad hoc queries for characters by traits
 
 ## Raid Reports
-* **/roster chaos** - Chaos Raid report
-* **/roster spotlight** - Spotlight Raid report
+* [**/roster chaos**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Chaos) - Chaos Raid report
+* [**/roster spotlight**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Spotlight) - Spotlight Raid report
 
 ## Saga and Dark Dimension Reports
-* **/roster profx and profx_low** -- Professor X Saga reports
-* **/roster dd8, dd7, dd6, dd5** -- Dark Dimension reports
+* [**/roster profx and profx_low**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-ProfX) -- Professor X Saga reports
+* [**/roster dd8, dd7, dd6, dd5**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Dark-Dimension) -- Dark Dimension reports
 
 ## Other Reports
-* **/roster all_chars** -- All Characters report
-* **/roster html** -- Generate tabbed HTML output instead
-* **/roster csv** -- Generate a CSV file output instead
+* [**/roster all_chars**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-All_Chars) -- All Characters report
+* [**/roster html**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-HTML) -- Generate tabbed HTML output instead
+* [**/roster csv**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-CSV) -- Generate a CSV file output instead
