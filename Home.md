@@ -36,5 +36,4 @@ In January 2024, I started building a Discord bot which allowed leaders and capt
 
 # Author
 Email: [michael@uw.edu](mailto:michael@uw.edu)
-
 GitHub: https://github.com/fatcat4096
