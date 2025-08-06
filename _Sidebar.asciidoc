@@ -1,7 +1,7 @@
 = MSF RosterBot
 
-. link:./subitem1[How to Install MSF RosterBot]
-. link:./subitem1[How to Use MSF RosterBot]
+.link:./subitem1[How to Install MSF RosterBot]
+.link:./subitem1[How to Use MSF RosterBot]
 
 ./roster Commands
 [%collapsible]
