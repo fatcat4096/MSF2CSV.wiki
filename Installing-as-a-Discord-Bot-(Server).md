@@ -33,9 +33,10 @@ Once you have the Installation Dialog displayed:
 
 1. Select the correct server from the **Add To Server** drop-down list and then click on **Continue** to see the list of requested rights.
 
-<img width="384" height="523" alt="image" src="https://github.com/user-attachments/assets/80b7795d-8ed0-41b0-9b2a-bce724377e96" />
+> <img width="384" height="523" alt="image" src="https://github.com/user-attachments/assets/80b7795d-8ed0-41b0-9b2a-bce724377e96" />
 
 2. Click on **Authorize** to complete the Installation process.
 
-<img width="421" height="623" alt="image" src="https://github.com/user-attachments/assets/99e0d454-f08e-4329-b52a-a6844e0ba0a7" />
+> <img width="421" height="623" alt="image" src="https://github.com/user-attachments/assets/99e0d454-f08e-4329-b52a-a6844e0ba0a7" />
 
+3. Once installation is complete, you'll be able to use **/roster** and **/alliance** commands anywhere on the server that slash commands are allowed
