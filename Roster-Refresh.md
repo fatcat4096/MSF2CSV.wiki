@@ -20,4 +20,4 @@ This command requests fresh roster data for all alliance members from Marvel Str
 When this occurs, the system will display the requested report using the original (Stale) data, run **/roster refresh**, and then update the graphic with fresh data.
 
 **Example of auto-refresh:**
-> <img width="422" height="524" alt="image" src="https://github.com/user-attachments/assets/351d7d35-5d6d-4989-8e29-49856e95bdbd" />
+> <img width="421" height="544" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
