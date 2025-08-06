@@ -22,7 +22,7 @@ I've written several guides that each address different needs.
 * [**/Roster Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
 * [**/Alliance Commands**](https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot)
 
-# The History: From CSV to RosterBot:
+# The History: From CSV to RosterBot
 
 How did we get here?
 
