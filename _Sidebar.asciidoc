@@ -8,7 +8,7 @@
 . https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-a-Discord-Bot-(Server)[Installing as a Discord Bot (Server)]
 . https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-an-App-(User-or-Server)[Installing as an App (User or Server)]
 
-== https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Use-MSF-RosterBot[How to Use MSF RosterBot]
+.link:https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Use-MSF-RosterBot[How to Use MSF RosterBot]
 
 .link:https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands[Using Roster Commands]
 [%collapsible]
