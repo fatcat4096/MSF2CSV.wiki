@@ -1,6 +1,7 @@
 = MSF RosterBot
 
-https://github.com/fatcat4096/MSF2CSV/wiki/_Sidebar/_edit[Home]
+== https://github.com/fatcat4096/MSF2CSV/wiki/_Sidebar/_edit[Home]
+
 .link:./subitem1[How to Install MSF RosterBot]
 .link:./subitem1[How to Use MSF RosterBot]
 
