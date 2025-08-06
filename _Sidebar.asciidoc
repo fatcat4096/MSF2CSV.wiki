@@ -2,8 +2,10 @@
 
 == https://github.com/fatcat4096/MSF2CSV/wiki[Home]
 == https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Install-MSF-RosterBot[How to Install MSF RosterBot]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-a-Discord-Bot-(Server)[Installing as a Discord Bot (Server)]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-an-App-(User-or-Server)[Installing as an App (User or Server)]
+[%collapsible]
+====
+.https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-a-Discord-Bot-(Server)[Installing as a Discord Bot (Server)]
+.https://github.com/fatcat4096/MSF2CSV/wiki/Installing-as-an-App-(User-or-Server)[Installing as an App (User or Server)]
 
 == https://github.com/fatcat4096/MSF2CSV/wiki/How-to-Use-MSF-RosterBot[How to Use MSF RosterBot]
 
@@ -13,20 +15,19 @@
 . https://github.com/fatcat4096/MSF2CSV/wiki/Roster-All-Chars[Roster All Chars]
 . https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info[Roster Alliance_Info]
 . https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis[Roster Analysis]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char[Roster By_Char]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Trait[Roster By_Trait]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Chaos[Roster Chaos]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-CSV[Roster CSV]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Dark-Dimension-Reports[Roster Dark Dimension Reports]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-HTML[Roster HTML]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-ProfX[Roster ProfX]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh[Roster Refresh]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Spotlight[Roster Spotlight]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Summary[Roster Summary]
+. https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Teams[Roster Teams]
 
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char[Roster By_Char]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Trait[Roster By_Trait]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Chaos[Roster Chaos]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-CSV[Roster CSV]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Dark-Dimension-Reports[Roster Dark Dimension Reports]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-HTML[Roster HTML]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-ProfX[Roster ProfX]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh[Roster Refresh]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Spotlight[Roster Spotlight]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Summary[Roster Summary]
-== https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Teams[Roster Teams]
-
-. link:https://github.com/fatcat4096/MSF2CSV/wiki/Using--Alliance-Commands[Using Alliance Commands]
+.link:https://github.com/fatcat4096/MSF2CSV/wiki/Using--Alliance-Commands[Using Alliance Commands]
 [%collapsible]
 ====
 . link:./subitem1[Help]
