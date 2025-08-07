@@ -30,7 +30,7 @@ How did we get here?
 
 The Marvel Strike Force website used to provide a CSV download option which provided full roster stats for everyone in the alliance. Alliance leaders used this information to manage their alliances and plan for raid and wars. In June 2023, this feature was removed during a website "upgrade". After waiting two months, I realized it wasn't coming back and began working to fix the situation. 
 
-Initially, I built [**MSF2CSV**](https://github.com/fatcat4096/MSF2CSV) to scrape the website and output the original CSV file. Quickly, I decided to automate the analysis I used to do manually in spreadsheets with pivot tables. In just less than a week, I had code running well and generating some impressive analysis of roster data.
+Initially, I built [**MSF2CSV**](https://github.com/fatcat4096/MSF2CSV/blob/main/README.md) to scrape the website and output the original CSV file. Quickly, I decided to automate the analysis I used to do manually in spreadsheets with pivot tables. In just less than a week, I had code running well and generating some impressive analysis of roster data.
 
 I spent the first six months building detailed, colorful reports to plan for and provide insight into individual Characters, Teams, Raids, Dark Dimension, etc. Unfortunately, the HTML files it made weren't easily shared within Discord, where game planning and discussion took place.
 
