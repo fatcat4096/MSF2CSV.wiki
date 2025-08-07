@@ -3,7 +3,7 @@
 This command requests fresh roster data for all alliance members from Marvel Strike Force servers.
 
 **Example Output:**
-> <img width="337" height="607" alt="image" src="https://github.com/user-attachments/assets/bb71b9d8-8a91-46c3-adc9-743dbd8dc95d" />
+> <img width="169" height="304" alt="image" src="https://github.com/user-attachments/assets/bb71b9d8-8a91-46c3-adc9-743dbd8dc95d" />
 
 The above shows the initial run of _**/roster refresh**_, where all rosters found are **NEW**.
 
