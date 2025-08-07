@@ -1,13 +1,13 @@
 # /alliance Commands
 
-**/alliance** allows players to connect and maintain the alliance info within MSF RosterBot.
+_**/alliance**_ allows players to connect and maintain the alliance info within MSF RosterBot.
 
-**/alliance link** and **/alliance revoke** can be used by anyone, but the *MAJORITY* of these commands are usable only by users which MSF RosterBot recognizes as Alliance Captains, Leaders, or Admins. 
+_**/alliance link**_ and _**/alliance revoke**_ can be used by anyone, but the *MAJORITY* of these commands are usable only by users which MSF RosterBot recognizes as Alliance Captains, Leaders, or Admins. 
 
 If you are an Alliance Captain or Leader and MSF RosterBot tells you that you don't have the right to use some of these commands, it is because your Discord ID is not connected to an in-game player name. This can be fixed by either:
 
-* using **/alliance link** to link your Captain/Leader level player roster
-* having another Captain/Leader use **/alliance set_discord** link your Discord ID to your in-game name
+* using _**/alliance link**_ to link your Captain/Leader level player roster
+* having another Captain/Leader use _**/alliance set_discord**_ link your Discord ID to your in-game name
 
 _For security reasons, the Alliance Leader's Discord ID cannot be set manually with **/alliance set_discord.**_
 
