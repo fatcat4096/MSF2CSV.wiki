@@ -4,8 +4,7 @@
 
 These commands can be used by anyone with access to MSF RosterBot. The only requirement is that MSF RosterBot knows *which* Alliance you are requesting a **/roster** report for.
 
-To find a valid alliance, MSF RosterBot looks for:
-
+> To find a valid alliance, MSF RosterBot looks for:
 > * a 'default alliance' assigned to the channel/thread
 > * a 'default alliance' assigned to your Discord ID
 > * any linked Alliances that you have added using **/alliance link**
