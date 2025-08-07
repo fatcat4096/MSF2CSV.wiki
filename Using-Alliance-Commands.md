@@ -9,7 +9,7 @@ If you are an Alliance Captain or Leader and MSF RosterBot tells you that you do
 * using **/alliance link** to link your Captain/Leader level player roster
 * asking another player who is linked to use **/alliance set_discord** to tie your Discord ID to an in-game name
 
-*For security reasons, the Alliance Leader's Discord ID cannot be set manually with **/alliance set_discord.** *
+_For security reasons, the Alliance Leader's Discord ID cannot be set manually with **/alliance set_discord.**_
 
 ***
 
