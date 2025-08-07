@@ -16,7 +16,7 @@ The above shows the initial run of _**/roster refresh**_, where all rosters foun
 
 _Members with **NOT_AVAIL** are listed separately in the Summary Status. Members with **TIMEOUT** are simply not included._
 
-
+***
 
 ## OPTIONAL ARGS - show_old:
 * **Remove OLD entries** *(default)* -- Only show changed entries. Players with OLD data are removed from the Refresh Summary after refresh is complete.
