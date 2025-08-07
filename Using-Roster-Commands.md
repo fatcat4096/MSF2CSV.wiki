@@ -10,7 +10,7 @@ To find a valid alliance, MSF RosterBot looks for:
 * a 'default alliance' assigned to your Discord ID
 * any linked Alliances that you have added using **/alliance link**
 
-If no valid alliance can be found, MSF RosterBot provides a URL to allow you to link your own roster (which will give you an implicit 'default alliance').
+_If no valid alliance can be found, MSF RosterBot provides a URL to allow you to link your own roster (which will give you an implicit 'default alliance')._
 
 ***
 
