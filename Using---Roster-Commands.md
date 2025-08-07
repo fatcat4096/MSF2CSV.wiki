@@ -12,6 +12,8 @@ To find a valid alliance, MSF RosterBot looks for:
 
 *If no valid alliance can be found, MSF RosterBot provides a URL to allow you to link your own roster (which will give you an implicit 'default alliance').*
 
+***
+
 ## General Commands
 * [**/roster help**](https://github.com/fatcat4096/MSF2CSV/wiki/Using---Roster-Commands) -- Displays all commands in the /roster module
 * [**/roster refresh**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh) -- Request fresh info. Automatic if data is older than 24 hours
