@@ -17,16 +17,16 @@ With MSF RosterBot installed as an App Integration on your server:
 
 The main disadvantage to installing as an app integration is that your users will not be able to use **/set_default** on threads/channels to make it easier for less tech-savvy teammates.
 
-## Install Process -- Direct Link
+## Installing as an App Integration -- Direct Link
 
 The easiest way to install as an App Integration is by clicking on the link [**HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894
 ) to begin the install process.
 
-## Install Process -- MSF RosterBot Bio
+## Installing as an App Integration -- MSF RosterBot Bio
 
-Installation as an App Integration can also be done from the MSF RosterBot bio. 
+Installation can also be done from the MSF RosterBot bio. 
 
-To view this, click on either the **MSF RosterBot icon** or **user name**:
+1. To view this, click on either the **MSF RosterBot icon** or **user name**:
 
 > <img width="417" height="129" alt="image" src="https://github.com/user-attachments/assets/8f7ac971-0ee0-4581-8f93-0887c86aab2a" />
 
@@ -34,7 +34,7 @@ To view this, click on either the **MSF RosterBot icon** or **user name**:
 
 > <img width="328" height="318" alt="image" src="https://github.com/user-attachments/assets/8cc7cf58-9f9e-4061-8e76-983c6735897a" />
 
-# Install process 
+## Install process 
 
 1. Click on:
 * **Add to My Apps** for a **user-based installation** or
