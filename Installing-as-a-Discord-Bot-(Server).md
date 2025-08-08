@@ -25,7 +25,7 @@ Using **/invite** will cause MSF RosterBot to send you a private message with an
 
 > <img width="828" height="241" alt="image" src="https://github.com/user-attachments/assets/69ca7f71-6396-4805-b886-ea2a9a693af3" />
 
-Click on **CLICK HERE** to begin the install process.
+Click on "**CLICK HERE**" to begin the install process.
 
 ## Install Process
 
