@@ -19,6 +19,8 @@ _Members with **NOT_AVAIL** are listed separately in the Summary Status. Members
 ***
 
 ## OPTIONAL ARGS - show_old:
+This argument controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete.
+
 * **Remove OLD entries** *(default)* -- Only show changed entries. Players with OLD data are removed from the Refresh Summary after refresh is complete.
 * **Show OLD entries** -- Refresh Summary includes all player statuses: NEW, OLD, and UPD.
 * **Show ONLY summary** -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD. This option is used for 
