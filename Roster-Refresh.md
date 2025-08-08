@@ -19,9 +19,9 @@ _Members with **NOT_AVAIL** are listed separately in the Summary Status. Members
 ***
 
 ## PLEASE NOTE:
-_**/roster refresh**_ typically does NOT need to be explicitly called. MSF RosterBot will automatically call _**/roster refresh**_ if data used for a _**/roster**_ report is stale.
+_**/roster refresh**_ typically does NOT need to be explicitly called. MSF RosterBot will automatically call _**/roster refresh**_ if data used for a _**/roster**_ report is older than 24 hours (stale).
 
-When this occurs, the system will display the requested report using the original (Stale) data, run _**/roster refresh**_, and then update the graphic with fresh data.
+When this occurs, the system will display the requested report using the original (stale) data, run _**/roster refresh**_, and then update the graphic with fresh data.
 
 **Example of auto-refresh:**
 > <img width="421" height="544" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
