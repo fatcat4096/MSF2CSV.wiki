@@ -9,7 +9,7 @@ The main advantage to installing as a traditional bot is that you will be able t
 
 ## Installing as a Discord Bot - Direct Link
 
-The easiest and most direct way to install MSF RosterBot is by clicking on the [**LINK HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894&permissions=274877958144&integration_type=0&scope=bot) to begin the install process.
+The easiest way to install as a Discord Bot is by clicking on the link [**HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894&permissions=274877958144&integration_type=0&scope=bot) to begin the install process.
 
 ## Installing as a Discord Bot - "ADD BOT" Links
 
