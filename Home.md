@@ -26,6 +26,8 @@ I've written several guides that each address different needs.
 
 <img width="1250" height="300" alt="image" src="https://github.com/user-attachments/assets/e2c861f8-91b6-49cb-b288-4b5224326437" />
 
+<img width="1250" height="300" alt="image" src="https://github.com/user-attachments/assets/3b8d20a3-77a4-476a-98d2-45e752c392c9" />
+
 
 # The History: From CSV to RosterBot
 
