@@ -17,24 +17,31 @@ With MSF RosterBot installed as an App Integration on your server:
 
 The main disadvantage to installing as an app integration is that your users will not be able to use **/set_default** on threads/channels to make it easier for less tech-savvy teammates.
 
-## Install Process
+## Install Process -- Direct Link
 
-App Integration installation is done from the MSF RosterBot bio. 
+The easiest way to install as an App Integration is by clicking on the link [**HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894
+) to begin the install process.
 
-1. To view this, click on either the **MSF RosterBot icon** or **user name**:
+## Install Process -- MSF RosterBot Bio
+
+Installation as an App Integration can also be done from the MSF RosterBot bio. 
+
+To view this, click on either the **MSF RosterBot icon** or **user name**:
 
 > <img width="417" height="129" alt="image" src="https://github.com/user-attachments/assets/8f7ac971-0ee0-4581-8f93-0887c86aab2a" />
 
-2. Inside the bio, click on **+ Add App**:
+2. Inside the bio, click on **+ Add App** to begin the Install Process.
 
 > <img width="328" height="318" alt="image" src="https://github.com/user-attachments/assets/8cc7cf58-9f9e-4061-8e76-983c6735897a" />
 
-3. Click on:
+# Install process 
+
+1. Click on:
 * **Add to My Apps** for a **user-based installation** or
 * **Add to Server** to add the App Integration to a server you administer.
 
 > <img width="458" height="142" alt="image" src="https://github.com/user-attachments/assets/cf3b3a8e-6a99-4faa-b440-5dad3835a9c5" />
 
-4. Once installation is complete, you'll be able to use **/roster** and **/alliance** commands:
+2. Once installation is complete, you'll be able to use **/roster** and **/alliance** commands:
 * user-based -- anywhere in Discord (channels, threads, and Private/Direct Messages) or
 * server-based -- anywhere on the server that slash commands are allowed
