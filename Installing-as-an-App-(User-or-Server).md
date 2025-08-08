@@ -37,8 +37,8 @@ Installation can also be done from the MSF RosterBot bio.
 ## Install process 
 
 1. Click on:
-* **Add to My Apps** for a **user-based installation** or
-* **Add to Server** to add the App Integration to a server you administer.
+* "**Add to My Apps**" for a **user-based installation** or
+* "**Add to Server**" to add the App Integration to a server you administer.
 
 > <img width="458" height="142" alt="image" src="https://github.com/user-attachments/assets/cf3b3a8e-6a99-4faa-b440-5dad3835a9c5" />
 
