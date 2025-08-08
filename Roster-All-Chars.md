@@ -16,4 +16,4 @@ Without at least a few options specified, the graphics being generated are huge 
 ***
 
 ## OPTIONAL ARGS - show_old:
-This argument controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete. More info can be found [**HERE**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old).
+[**show_old**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old) controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete.
