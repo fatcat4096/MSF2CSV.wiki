@@ -1,22 +1,14 @@
 # /roster analysis
 
-This report offers in-depth roster analysis of each player.
+This report offers in-depth roster analysis of each alliance member.
 
 **Example Output:**
 
 > <img width="615" height="447" alt="image" src="https://github.com/user-attachments/assets/b0153e69-c49e-4c14-9b11-ed9392358e63" />
 
-
-The above shows the initial run of _**/roster refresh**_, where all rosters found are **NEW**.
-
-**Possible Summary statuses:**
-* **NEW** - New data. First run, or recent addition to alliance.
-* **OLD** - Old data. No change since last refresh.
-* **UPD** - Updated data. Number indicates change.
-* **NOT_AVAIL** - Member has not shared their Roster
-* **TIMEOUT** - MSF API is not responding. Try later.
-
-_Members with **NOT_AVAIL** are listed separately in the Summary Status. Members with **TIMEOUT** are simply not included._
+The default output includes both Actual views and a Progressive view of the data. 
+* **The "Actual" view** represents exact counts of characters at each level/statistic.
+* **The "Progressive" view** indicates how many characters have been built _through_ a given state and was a stepping stone to being able to represent a coherent view of historical data and progress.
 
 ***
 
