@@ -18,7 +18,7 @@ _Members with **NOT_AVAIL** are listed separately in the Summary Status. Members
 
 ***
 
-## OPTIONAL ARGS - show_old:
+[## OPTIONAL ARGS - show_old:](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old)
 This argument controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete.
 
 * **Remove OLD entries** *(default)* -- Only show changed entries. Players with OLD data are removed from the Refresh Summary after refresh is complete.
