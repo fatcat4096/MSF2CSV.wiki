@@ -24,6 +24,10 @@ I've written several guides that each address different needs.
 
 <img width="1250" height="300" alt="image" src="https://github.com/user-attachments/assets/9a5dedbb-9fd6-465d-bdbd-c68abb235a44" />
 
+<img width="1250" height="300" alt="image" src="https://github.com/user-attachments/assets/b6c3fd7c-4584-4f8d-9213-f02c1d6b007f" />
+
+
+
 # The History: From CSV to RosterBot
 
 How did we get here?
