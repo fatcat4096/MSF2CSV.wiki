@@ -5,8 +5,6 @@ With the bot installed on your server:
 * **MSF RosterBot** will be added as a user to your server and
 * a custom Role will be defined for **MSF RosterBot**
 
-The main advantage to installing as a traditional bot is that you will be able to use **/alliance set_default** on threads/channels to make it easier for less tech-savvy teammates.
-
 ## Installing as a Discord Bot - Direct Link
 
 The easiest way to install as a Discord Bot is by clicking on the link [**HERE**](https://discord.com/oauth2/authorize?client_id=1155238921345695894&permissions=274877958144&integration_type=0&scope=bot) to begin the install process.
