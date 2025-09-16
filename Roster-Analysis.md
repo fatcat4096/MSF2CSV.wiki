@@ -21,4 +21,4 @@ The top view includes Actual counts, i.e. how many characters are currently at e
 [**colors**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-colors) allows the user to select different color schemes to use for visualizing data.
 
 ## OPTIONAL ARGS - defaults:
-[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in Optional arguments as a default for later uses of the same command.
+[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in Optional arguments for later uses of the same command.
