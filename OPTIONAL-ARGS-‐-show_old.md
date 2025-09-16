@@ -2,7 +2,7 @@ This argument controls how the roster refresh summary is displayed after _**/ros
 
 ***
 
-## <u>**Remove OLD entries**</u> *(default)*
+### <u>**Remove OLD entries**</u> *(default)*
 Only show changed entries. Players with OLD data are removed from the Refresh Summary after refresh is complete.
 
 **Example of "Remove OLD entries":**
@@ -11,7 +11,7 @@ Only show changed entries. Players with OLD data are removed from the Refresh Su
 
 ***
 
-## <u>**Show OLD entries**</u>
+### <u>**Show OLD entries**</u>
 Refresh Summary includes all player statuses: NEW, OLD, and UPD (updated).
 
 **Example of "Show OLD entries":**
@@ -20,7 +20,7 @@ Refresh Summary includes all player statuses: NEW, OLD, and UPD (updated).
 
 ***
 
-## <u>**Show ONLY summary**</u>
+### <u>**Show ONLY summary**</u>
 Refresh Summary includes ONLY counts of NEW, OLD, and UPD (updated).<br>_(This option is used by automatic refresh requests, when **/roster** is used on stale data, more than 24 hours old.)_
 
 **Example of "Show ONLY summary":**
