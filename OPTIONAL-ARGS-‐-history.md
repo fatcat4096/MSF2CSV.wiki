@@ -7,7 +7,7 @@ This shows the report with no historical data included.
 
 ***
 
-## History Below options
+**History Below options**
 **History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
 
 **Example output:**
