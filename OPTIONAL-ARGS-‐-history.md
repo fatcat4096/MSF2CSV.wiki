@@ -4,7 +4,7 @@ This argument controls whether historical information should be included for a g
 
 * <u>**No History**</u> *(default)* -- This shows the report with no historical data included. This option is mainly included for use with **defaults: Save Defaults**
 
-### History Below
+### History Below options
 **History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
 
 **Example of "History Below"> output:**
@@ -14,7 +14,7 @@ This argument controls whether historical information should be included for a g
 * <u>**History Below, Use Oldest**</u> -- This includes History information BELOW the requested info and provides a comparison against the oldest entries in your cached data.  
 * <u>**History Below, Choose Date**</u> -- This includes History information BELOW the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available
 
-### History on Right
+### History on Right options
 **History on Right** makes most sense when requesting reports which will be narrower, returning 5 toons or less.
 
 **Example of "History on Right" output:**
@@ -24,7 +24,7 @@ This argument controls whether historical information should be included for a g
 * <u>**History on Right, Use Oldest**</u> -- This includes History information on the RIGHT SIDE of the requested info and provides a comparison against the oldest entries in your cached data.  
 * <u>**History on Right, Choose Date**</u> -- This includes History information on the RIGHT SIDE of the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available.
 
-### Inline History
+### Inline History options
 **Inline History** makes most sense when requesting information for a few, specific players; as such, it automatically prompts for the players to include in the report. It displays the historical data directly beneath the current data.
 
 **Example of "Inline History" output:**
