@@ -6,28 +6,15 @@ This report is a top level view of all alliance members.
 
 > <img width="415" height="450" alt="image" src="https://github.com/user-attachments/assets/93b6cbd5-d158-4a9d-86bd-cde8bdd9e56e" />
 
-The above shows the initial run of _**/roster refresh**_, where all rosters found are **NEW**.
+Any known Discord IDs are shown underneath the corresponding names. MSF RosterBot makes not of a player's Discord ID when they use **/alliance link** and uses this connection to determine whether certain _**/alliance**_ commands which are only available to Captains and Leaders may be used.
 
-**Possible Summary statuses:**
-* **NEW** - New data. First run, or recent addition to alliance.
-* **OLD** - Old data. No change since last refresh.
-* **UPD** - Updated data. Number indicates change.
-* **NOT_AVAIL** - Member has not shared their Roster
-* **TIMEOUT** - MSF API is not responding. Try later.
-
-_Members with **NOT_AVAIL** are listed separately in the Summary Status. Members with **TIMEOUT** are simply not included._
+_(Captains and Leaders can manually set the Discord ID for a user with the **/alliance set_discord** command.)_
 
 ***
 
-## PLEASE NOTE:
-_**/roster refresh**_ typically does NOT need to be explicitly called. MSF RosterBot will automatically call _**/roster refresh**_ if data used for a _**/roster**_ report is older than 24 hours (stale).
+## OPTIONAL ARGS - history:
+[**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the Alliance Info output.
 
-When this occurs, the system will display the requested report using the original (stale) data, run _**/roster refresh**_, and then update the graphic with fresh data.
 
-**Example of auto-refresh:**
-> <img width="421" height="544" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
-
-***
-
-## OPTIONAL ARGS - show_old:
-[**show_old**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old) controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete.
+## OPTIONAL ARGS - defaults:
+[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in Optional arguments as a default for later uses of the same command.
