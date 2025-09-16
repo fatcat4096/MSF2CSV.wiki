@@ -13,7 +13,7 @@ _(Captains and Leaders can manually associate a player's in-game with a Discord 
 ***
 
 ## OPTIONAL ARGS - history:
-[**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history#roster-alliance_info-and-roster-analysis) controls whether historical context is included in the Alliance Info output.
+[**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the Alliance Info output.
 
 
 ## OPTIONAL ARGS - defaults:
