@@ -56,8 +56,10 @@ Prompts for players, and then for a specific date to compare against. If no date
 
 ## [**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) and [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
 These two commands offer only limited selections for the **history** option:
+
 ###<u>**Compare vs Oldest Entry**</u>
 Automatically uses the oldest date possible for comparison.
+
 ###<u>**Choose Date...**</u>
 Prompts to allow selection of a specific historical entry. If none selected after 30 seconds, MSF RosterBot automatically uses the oldest date possible for comparison.
 
