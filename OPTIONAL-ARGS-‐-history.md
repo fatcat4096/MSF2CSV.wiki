@@ -2,8 +2,10 @@ This argument controls whether historical information should be included for a g
 
 ## Special Cases
 
-**/roster alliance_info** and **/roster analysis**
+[**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) and [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
 * These two commands offer limited selections: **Compare vs Oldest Entry** and **Choose Date...**
+* **Compare vs Oldest Entry** -- Automatically uses the oldest date possible for comparison.
+* **Choose Date..** -- Prompts to allow selection of a specific historical entry. If none selected after 30 seconds, MSF RosterBot automatically uses the oldest date possible for comparison.
 
 **/roster by_char:**
 * This report automatically includes historical data if only a single character is selected. 
