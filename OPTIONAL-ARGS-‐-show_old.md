@@ -18,9 +18,7 @@ This argument controls how the roster refresh summary is displayed after _**/ros
 
 ***
 
-* <u>**Show ONLY summary**</u> -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD (updated).
-
-_(This option is used by automatic refresh requests, when **/roster** is used on stale data, more than 24 hours old.)_
+* <u>**Show ONLY summary**</u> -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD (updated).<br>_(This option is used by automatic refresh requests, when **/roster** is used on stale data, more than 24 hours old.)_
 
 **Example of "Show ONLY summary":**
 > <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/94792539-bcd8-4346-91e0-2c46acb5e1e8" />
