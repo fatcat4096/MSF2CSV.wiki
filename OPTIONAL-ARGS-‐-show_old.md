@@ -16,4 +16,5 @@ This argument controls how the roster refresh summary is displayed after _**/ros
 * **Show ONLY summary** -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD. This option is used for 
 
 **Example of "Show ONLY summary":**
+> <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/94792539-bcd8-4346-91e0-2c46acb5e1e8" />
 > <img width="303" height="118" alt="image" src="https://github.com/user-attachments/assets/94792539-bcd8-4346-91e0-2c46acb5e1e8" />
