@@ -14,7 +14,7 @@ This argument controls whether historical information should be included for a g
 
 ## Standard Options
 
-* **No History** *(default)* -- This shows the report with no historical data included. This option is mainly included for use with **defaults: Save Defaults**
+* **<u>No History</u>** *(default)* -- This shows the report with no historical data included. This option is mainly included for use with **defaults: Save Defaults**
 
 ### History Below
 **History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
