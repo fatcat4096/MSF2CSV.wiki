@@ -1,32 +1,36 @@
 This argument controls whether historical information should be included for a given report.
 
-## Standard Options
+# Standard Options
 
-* <u>**No History**</u> *(default)* -- This shows the report with no historical data included.
+### <u>**No History**</u> *(default)*
+This shows the report with no historical data included.
 
 ***
 
-### History Below options
+## History Below options
 **History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
 
 **Example output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c32b220a-c366-4611-bea9-5e5ef7848980" />
 **Command used:** _/roster profx section:Shadow King: X-Treme (T20 Global Hero) history:History Below, Use Oldest_
 
-* <u>**History Below, Use Oldest**</u> -- This includes History information BELOW the requested info and provides a comparison against the oldest entries in your cached data.  
+### <u>**History Below, Use Oldest**</u>
+This includes History information BELOW the requested info and provides a comparison against the oldest entries in your cached data.  
 * <u>**History Below, Choose Date**</u> -- This includes History information BELOW the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available
 
 ***
 
-### History on Right options
+## History on Right options
 **History on Right** makes most sense when requesting reports which will be narrower, returning 5 toons or less.
 
 **Example output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/510a288f-9cc1-4019-a6e9-95342eba5acc" />
 **Command used:** _/roster spotlight section:Uncanny Avengers history:History on Right, Use Oldest_
 
-* <u>**History on Right, Use Oldest**</u> -- This includes History information on the RIGHT SIDE of the requested info and provides a comparison against the oldest entries in your cached data.  
-* <u>**History on Right, Choose Date**</u> -- This includes History information on the RIGHT SIDE of the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available.
+### <u>**History on Right, Use Oldest**</u>
+This includes History information on the RIGHT SIDE of the requested info and provides a comparison against the oldest entries in your cached data.  
+### <u>**History on Right, Choose Date**</u>
+This includes History information on the RIGHT SIDE of the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available.
 
 ***
 
