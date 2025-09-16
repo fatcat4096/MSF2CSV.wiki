@@ -25,7 +25,6 @@ When this occurs, the system will display the requested report using the origina
 
 **Example of auto-refresh:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
-> <img width="421" height="544" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
 
 ***
 
