@@ -9,7 +9,7 @@ This argument controls whether historical information should be included for a g
 ### History Below options
 **History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
 
-**Example of "History Below"> output:**
+**Example of "History Below" output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c32b220a-c366-4611-bea9-5e5ef7848980" />
 **Command used:** _/roster profx section:Shadow King: X-Treme (T20 Global Hero) history:History Below, Use Oldest_
 
