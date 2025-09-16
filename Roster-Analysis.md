@@ -3,24 +3,22 @@
 This report offers in-depth roster analysis of each alliance member.
 
 **Example Output:**
+> <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/b0153e69-c49e-4c14-9b11-ed9392358e63" />
 
-> <img width="615" height="447" alt="image" src="https://github.com/user-attachments/assets/b0153e69-c49e-4c14-9b11-ed9392358e63" />
+This report displays a roster analysis showing counts of toons at each level of all of the different stats -- Stars, Red Stars, Diamonds, ISO, Gear Tier, T4 abilities, Levels, and OP.
 
-The default output includes both Actual views and a Progressive view of the data. 
-* **The "Actual" view** represents exact counts of characters at each level/statistic.
-* **The "Progressive" view** indicates how many characters have been built _through_ a given state and was a stepping stone to being able to represent a coherent view of historical data and progress.
-
-***
-
-## PLEASE NOTE:
-_**/roster refresh**_ typically does NOT need to be explicitly called. MSF RosterBot will automatically call _**/roster refresh**_ if data used for a _**/roster**_ report is older than 24 hours (stale).
-
-When this occurs, the system will display the requested report using the original (stale) data, run _**/roster refresh**_, and then update the graphic with fresh data.
-
-**Example of auto-refresh:**
-> <img width="421" height="544" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
+The top view includes Actual counts, i.e. how many characters are currently at each level. By default, the output also includes a Progressive view in a second panel. The Progressive view shows how many characters have been built up through each level to their current stats; it does a great job of visually representing a player's progress in the game.
 
 ***
 
-## OPTIONAL ARGS - show_old:
-[**show_old**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old) controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete.
+## OPTIONAL ARGS - progress:
+[**progress**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-progress) controls whether the progressive view is included in the report.
+
+## OPTIONAL ARGS - history:
+[**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
+
+## OPTIONAL ARGS - colors:
+[**colors**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-colors) allows the user to select different color schemes to use for visualizing data.
+
+## OPTIONAL ARGS - defaults:
+[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in Optional arguments as a default for later uses of the same command.
