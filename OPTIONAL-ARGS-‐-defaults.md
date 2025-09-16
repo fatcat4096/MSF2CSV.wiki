@@ -1,6 +1,6 @@
 This argument allows default values to be saved or reset for optional arguments on a given command. 
 
-* <u>**Save Defaults**</u> -- This option will save any optional arguments that have been filled and allow them to be assumed even if not entered.<br>_(Note: Your saved default values are visible with the **/alliance show_default** command)
+* <u>**Save Defaults**</u> -- This option will save any optional arguments that have been filled and allow them to be assumed even if not entered.<br>_(Note: Your saved default values are visible with the **/alliance show_default** command)_
 
 **Example of use -- original command:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/49a899ef-beb9-45bd-accd-1d454630ee9f" />
