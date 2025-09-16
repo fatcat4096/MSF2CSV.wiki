@@ -3,7 +3,6 @@
 This report is a top level view of all alliance members.
 
 **Example Output:**
-
 > <img width="415" height="450" alt="image" src="https://github.com/user-attachments/assets/93b6cbd5-d158-4a9d-86bd-cde8bdd9e56e" />
 
 Any known Discord IDs are shown underneath the corresponding names. MSF RosterBot makes note of a player's Discord Name and ID when they use **/alliance link** and uses this connection to determine whether certain _**/alliance**_ commands (which are only available to Captains and Leaders) may be used.
