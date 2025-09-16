@@ -16,7 +16,8 @@ This shows the report with no historical data included.
 
 ### <u>**History Below, Use Oldest**</u>
 This includes History information BELOW the requested info and provides a comparison against the oldest entries in your cached data.  
-* <u>**History Below, Choose Date**</u> -- This includes History information BELOW the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available
+### <u>**History Below, Choose Date**</u>
+This includes History information BELOW the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available
 
 ***
 
