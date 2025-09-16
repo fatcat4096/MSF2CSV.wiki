@@ -3,6 +3,7 @@
 This command requests fresh roster data for all alliance members from Marvel Strike Force servers.
 
 **Example Output:**
+> <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/bb71b9d8-8a91-46c3-adc9-743dbd8dc95d" />
 > <img width="338" height="607" alt="image" src="https://github.com/user-attachments/assets/bb71b9d8-8a91-46c3-adc9-743dbd8dc95d" />
 
 The above shows the initial run of _**/roster refresh**_, where all rosters found are **NEW**.
@@ -24,6 +25,7 @@ _**/roster refresh**_ typically does NOT need to be explicitly called. MSF Roste
 When this occurs, the system will display the requested report using the original (stale) data, run _**/roster refresh**_, and then update the graphic with fresh data.
 
 **Example of auto-refresh:**
+> <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
 > <img width="421" height="544" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
 
 ***
