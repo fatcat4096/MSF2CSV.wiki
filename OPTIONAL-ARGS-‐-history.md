@@ -9,7 +9,7 @@ This argument controls whether historical information should be included for a g
 ### History Below options
 **History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
 
-**Example of "History Below" output:**
+**Example output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c32b220a-c366-4611-bea9-5e5ef7848980" />
 **Command used:** _/roster profx section:Shadow King: X-Treme (T20 Global Hero) history:History Below, Use Oldest_
 
@@ -21,7 +21,7 @@ This argument controls whether historical information should be included for a g
 ### History on Right options
 **History on Right** makes most sense when requesting reports which will be narrower, returning 5 toons or less.
 
-**Example of "History on Right" output:**
+**Example output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/510a288f-9cc1-4019-a6e9-95342eba5acc" />
 **Command used:** _/roster spotlight section:Uncanny Avengers history:History on Right, Use Oldest_
 
@@ -33,7 +33,7 @@ This argument controls whether historical information should be included for a g
 ### Inline History options
 **Inline History** makes most sense when requesting information for a few, specific players; as such, it automatically prompts for the players to include in the report. It displays the historical data directly beneath the current data.
 
-**Example of "Inline History" output:**
+**Example output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e6a616d9-8a87-4dfd-90a2-cba094ec062c" />
 **Command used:** _/roster profx section:All Sections history:Inline History, Choose Players, Use Oldest_
 
