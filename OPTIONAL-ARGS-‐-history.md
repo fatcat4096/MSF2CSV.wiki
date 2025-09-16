@@ -7,7 +7,7 @@ This shows the report with no historical data included.
 
 ***
 
-**History Below options:**
+## History Below options:
 
 **History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
 
@@ -22,7 +22,7 @@ This includes History information BELOW the requested info and prompts the user 
 
 ***
 
-**History on Right options:**
+## History on Right options:
 
 **History on Right** makes most sense when requesting reports which will be narrower, returning 5 toons or less.
 
@@ -37,7 +37,7 @@ This includes History information on the RIGHT SIDE of the requested info and pr
 
 ***
 
-**Inline History options:**
+## Inline History options:
 
 **Inline History** makes most sense when requesting information for a few, specific players; as such, it automatically prompts for the players to include in the report. It displays the historical data directly beneath the current data.
 
@@ -54,7 +54,7 @@ Prompts for players, and then for a specific date to compare against. If no date
 
 # Special Cases
 
-## [**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) and [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
+[**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) and [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
 These two commands offer only limited selections for the **history** option:
 
 ### <u>**Compare vs Oldest Entry**</u>
