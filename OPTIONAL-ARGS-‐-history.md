@@ -3,9 +3,9 @@ This argument controls whether historical information should be included for a g
 ## Special Cases
 
 [**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) and [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
-* These two commands offer limited selections: **Compare vs Oldest Entry** and **Choose Date...**
-* **Compare vs Oldest Entry** -- Automatically uses the oldest date possible for comparison.
-* **Choose Date..** -- Prompts to allow selection of a specific historical entry. If none selected after 30 seconds, MSF RosterBot automatically uses the oldest date possible for comparison.
+* These two commands offer limited selections: <u>**Compare vs Oldest Entry**</u> and <u>**Choose Date...**</u>
+* <u>**Compare vs Oldest Entry**</u> -- Automatically uses the oldest date possible for comparison.
+* <u>**Choose Date...**</u> -- Prompts to allow selection of a specific historical entry. If none selected after 30 seconds, MSF RosterBot automatically uses the oldest date possible for comparison.
 
 [**/roster by_char:**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char)
 * This report automatically includes historical data if only a single character is selected. 
@@ -14,12 +14,12 @@ This argument controls whether historical information should be included for a g
 
 ## Standard Options
 
-* **<u>No History</u>** *(default)* -- This shows the report with no historical data included. This option is mainly included for use with **defaults: Save Defaults**
+* <u>**No History**</u> *(default)* -- This shows the report with no historical data included. This option is mainly included for use with **defaults: Save Defaults**
 
 ### History Below
-<u>**History Below**</u> makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
+**History Below** makes most sense when requesting reports which will be wider, i.e. returning more than 5 toons or a report that is split by Strike Teams or Left/Right sides of a raid.
 
-**Example of <u>"History Below"</u> output:**
+**Example of "History Below"> output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c32b220a-c366-4611-bea9-5e5ef7848980" />
 **Command used:** _/roster profx section:Shadow King: X-Treme (T20 Global Hero) history:History Below, Use Oldest_
 
@@ -27,9 +27,9 @@ This argument controls whether historical information should be included for a g
 * <u>**History Below, Choose Date**</u> -- This includes History information BELOW the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available
 
 ### History on Right
-<u>**History on Right**</u> makes most sense when requesting reports which will be narrower, returning 5 toons or less.
+**History on Right** makes most sense when requesting reports which will be narrower, returning 5 toons or less.
 
-**Example of "<u>History on Right</u>" output:**
+**Example of "History on Right" output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/510a288f-9cc1-4019-a6e9-95342eba5acc" />
 **Command used:** _/roster spotlight section:Uncanny Avengers history:History on Right, Use Oldest_
 
@@ -37,9 +37,9 @@ This argument controls whether historical information should be included for a g
 * <u>**History on Right, Choose Date**</u> -- This includes History information on the RIGHT SIDE of the requested info and prompts the user to select a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available.
 
 ### Inline History
-<u>**Inline History**</u> makes most sense when requesting information for a few, specific players; as such, it automatically prompts for the players to include in the report. It displays the historical data directly beneath the current data.
+**Inline History** makes most sense when requesting information for a few, specific players; as such, it automatically prompts for the players to include in the report. It displays the historical data directly beneath the current data.
 
-**Example of <u>"Inline History"</u> output:**
+**Example of "Inline History" output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e6a616d9-8a87-4dfd-90a2-cba094ec062c" />
 **Command used:** _/roster profx section:All Sections history:Inline History, Choose Players, Use Oldest_
 
