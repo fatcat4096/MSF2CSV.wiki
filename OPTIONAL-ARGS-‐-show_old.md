@@ -10,7 +10,7 @@ This argument controls how the roster refresh summary is displayed after _**/ros
 
 ***
 
-* <u>**Show OLD entries**</u> -- Refresh Summary includes all player statuses: NEW, OLD, and UPD.
+* <u>**Show OLD entries**</u> -- Refresh Summary includes all player statuses: NEW, OLD, and UPD (updated).
 
 **Example of "Show OLD entries":**
 > <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" /><BR>
@@ -18,7 +18,9 @@ This argument controls how the roster refresh summary is displayed after _**/ros
 
 ***
 
-* <u>**Show ONLY summary**</u> -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD. This option is used for 
+* <u>**Show ONLY summary**</u> -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD (updated).
+
+_(This option is used by automatic refresh requests, prompted when **/roster** commands are used on cached data older than 24 hours.)_
 
 **Example of "Show ONLY summary":**
 > <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/94792539-bcd8-4346-91e0-2c46acb5e1e8" />
