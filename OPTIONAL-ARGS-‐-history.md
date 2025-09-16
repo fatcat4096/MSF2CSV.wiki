@@ -54,12 +54,14 @@ Prompts for players, and then for a specific date to compare against. If no date
 
 # Special Cases
 
-### [**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) and [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
+## [**/roster alliance_info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info) and [**/roster analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
 These two commands offer only limited selections for the **history** option:
-* <u>**Compare vs Oldest Entry**</u> -- Automatically uses the oldest date possible for comparison.
-* <u>**Choose Date...**</u> -- Prompts to allow selection of a specific historical entry. If none selected after 30 seconds, MSF RosterBot automatically uses the oldest date possible for comparison.
+###<u>**Compare vs Oldest Entry**</u>
+Automatically uses the oldest date possible for comparison.
+###<u>**Choose Date...**</u>
+Prompts to allow selection of a specific historical entry. If none selected after 30 seconds, MSF RosterBot automatically uses the oldest date possible for comparison.
 
-### [**/roster by_char**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char)
+## [**/roster by_char**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char)
 * This command automatically includes historical data (comparing against oldest data) if only a single character is selected.
 * If a **"Choose Date"** option is selected, this output will honor the requested date selected.
 * If more than one character is selected, this command will use standard history options to control date and placement.
