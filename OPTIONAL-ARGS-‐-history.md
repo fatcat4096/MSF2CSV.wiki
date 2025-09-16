@@ -7,7 +7,7 @@ This argument controls whether historical information should be included for a g
 * **Compare vs Oldest Entry** -- Automatically uses the oldest date possible for comparison.
 * **Choose Date..** -- Prompts to allow selection of a specific historical entry. If none selected after 30 seconds, MSF RosterBot automatically uses the oldest date possible for comparison.
 
-[**/roster by_char:**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By-Char)
+[**/roster by_char:**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char)
 * This report automatically includes historical data if only a single character is selected. 
 * Will honor the request for a specific date if a **"Choose Date"** option is selected
 * Will honor the request for a specific date and placement if more than one character is selected
