@@ -34,15 +34,17 @@ This includes History information on the RIGHT SIDE of the requested info and pr
 
 ***
 
-### Inline History options
+## Inline History options
 **Inline History** makes most sense when requesting information for a few, specific players; as such, it automatically prompts for the players to include in the report. It displays the historical data directly beneath the current data.
 
 **Example output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e6a616d9-8a87-4dfd-90a2-cba094ec062c" />
 **Command used:** _/roster profx section:All Sections history:Inline History, Choose Players, Use Oldest_
 
-* <u>**Inline History, Choose Players, Use Oldest**</u> -- Prompts for players to include and automatically uses the oldest date. 
-* <u>**Inline History, Choose Players and Date**</u> -- Prompts for players, and then for a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available.
+### <u>**Inline History, Choose Players, Use Oldest**</u>
+Prompts for players to include and automatically uses the oldest date. 
+### <u>**Inline History, Choose Players and Date**</u>
+Prompts for players, and then for a specific date to compare against. If no date is selected within 30 seconds, the RosterBot automatically runs the report vs the oldest entry available.
 
 ***
 
