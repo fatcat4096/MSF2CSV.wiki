@@ -9,8 +9,8 @@ This argument controls how the roster refresh summary is displayed after _**/ros
 * **Show OLD entries** -- Refresh Summary includes all player statuses: NEW, OLD, and UPD.
 
 **Example of "Show OLD entries":**
-> <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" />
-> <img width="35%" height="35%" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" />
+> <img width="40%" height="40%" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" /><BR>
+> <img width="35%" height="35%" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" /><BR>
 > <img width="330" height="584" alt="image" src="https://github.com/user-attachments/assets/ad4ca8f1-7037-42ca-b945-5675c531dd21" />
 
 * **Show ONLY summary** -- Refresh Summary includes ONLY counts of NEW, OLD, and UPD. This option is used for 
