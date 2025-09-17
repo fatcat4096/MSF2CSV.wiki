@@ -15,7 +15,7 @@ This is a top level summary of the readiness of a player for a particular game m
 * For Dark Dimensions and Sagas, the summary reports the number of characters built to min reqs for a particular node.
 * For raids, the number reported is the relative rank in TCP for their team among all alliance members.
 
-Dark Dimensions and Sagas also include a _**Complete?**_ column with an indication of whether each member has completed the mode.
+Dark Dimensions and Sagas also include a _**Complete?**_ column which indicates whether a member has completed the mode.
 * A red X indicates the mode has not yet been completed once.
 * A yellow dot indicates the mode has been completed once; rewarded character is not at full strength.
 * A green dot indicates the mode has been completed fully; rewarded character is at 7 yellow stars.
