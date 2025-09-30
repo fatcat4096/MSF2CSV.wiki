@@ -5,7 +5,8 @@ This report offers information about roster readiness for each stage of the Anni
 **Example Output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c68812c2-3ecf-4b06-bae6-470adb7b2395" />
 
-This file format is not viewable within Discord. Click on the down arrow to download these files and view/use them on your computer.
+This file format is **NOT** viewable within Discord.
+Click on the down arrow to download these files and view/use them on your computer.
 
 **Example Output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e9a48109-e91e-40f6-881f-16a11baf3e76" />
