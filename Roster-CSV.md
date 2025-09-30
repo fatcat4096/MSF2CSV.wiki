@@ -1,8 +1,10 @@
 # /roster csv
 
-This report provides roster information in the original (2023 format) CSV files.
+This report provides roster information in the original format CSV files which were originally provided on the MSF website.
 
 **Example Output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/7f127304-f941-4180-bb1d-1555c13af855" />
 
-This is a legacy command. This CSV file is different than the CSV file hosted on the MSF website currently.
+These CSV files were removed from the website in June 2023. This CSV file is different than the CSV file hosted on the MSF website currently.
+
+This is a legacy command. No further development or changes are expected.
