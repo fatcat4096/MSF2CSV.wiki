@@ -13,10 +13,10 @@ Click on the down arrow to download these files and view/use them on your comput
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e9a48109-e91e-40f6-881f-16a11baf3e76" />
 
 Once downloaded, open the HTML file in any browser to view:
-* The first tab contains the requested Report
-* The second tab includes the Roster Analysis
-* The third tab includes the Alliance Info
-* The fourth tab includes By Char info for every character referenced in the report.
+* The first tab contains the requested report
+* The second tab includes the **Roster Analysis**
+* The third tab includes the **Alliance Info**
+* The fourth tab includes **By Char** info for every character referenced in the report.
 
 Also, please note:
 * Every table is sortable by clicking on the column headers.
