@@ -8,7 +8,7 @@ This report is a catch-all format, which includes options that appear in almost 
 
 ***
 
-**NOTE:** This report most useful when used with arguments / options to filter the amount of info being returned. As such, MSF RosterBot requires at least three options to be specified for this command. In most cases, another more specific report is available and should be used instead. 
+**NOTE:** This report most useful when used with arguments / options to filter the amount of info being returned. As such, at least three options are required for this command. In most cases, another more specific report is available and should be used instead. 
 
 ***
 
