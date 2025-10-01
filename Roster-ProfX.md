@@ -21,15 +21,6 @@ This report shows stats for each of the required / recommended toons for each of
 ## OPTIONS - max_chars
 * [**max_chars**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-max_chars) controls how many characters should be included in the output.
 
-## OPTIONS - min_level
-* [**min_level**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_level) specifies the minimum level a character must be built to for inclusion.
-
-## OPTIONS - min_tier
-* [**min_tier**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_tier) specifies the minimum gear tier a character must be built to for inclusion.
-
-## OPTIONS - min_iso
-* [**min_iso**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_iso) specifies the minimum ISO a character must be built to for inclusion.
-
 ## OPTIONS - history
 * [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls whether historical context is included in the report.
 
