@@ -2,14 +2,13 @@
 
 This report is a catch-all format, which includes options that appear in almost all other reports. 
 
-**Example Output** -- Mutant, Min Tier 20, Max Chars 10:
-
+**Example Output**:
 > <img width="680" height="377" alt="image" src="https://github.com/user-attachments/assets/bc2efb8e-91ed-43f4-bee1-a2c5253f7e19" />
+**Command used:** _/roster all_chars section:mutant min_tier:20 max_chars:10_
 
 ***
 
-## PLEASE NOTE:
-This report is really not useful without additional filters / arguments / options specified to limit the amount of information being returned. In most cases, another command with a more specific report is available and should be used.
+> **NOTE:** This report is really not useful without additional filters / arguments / options specified to limit the amount of information being returned. In most cases, another command with a more specific report is available and should be used.
 
 Without at least a few options specified, the graphics being generated are huge and not particularly useful. As such, MSF RosterBot requires at least three options to be specified for this command to be used.
 
