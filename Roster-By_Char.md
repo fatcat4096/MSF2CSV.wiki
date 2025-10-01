@@ -16,7 +16,7 @@ This report shows stats for each of the required / recommended toons for each of
 * [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-char_name) allows you to specify additional (up to 6) characters to be included in the report.
 
 ## OPTIONS - choose_info
-* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls which statistics are included in the report output.
+* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-choose_info) controls which statistics are included in the report output.
 
 ## OPTIONS - history
 * [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls whether historical context is included in the report.
