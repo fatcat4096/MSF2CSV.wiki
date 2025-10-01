@@ -12,13 +12,13 @@ The top view includes Actual counts, i.e. how many characters are currently at e
 ***
 
 ## OPTIONS - progress:
-[**progress**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-progress) controls whether the progressive view is included in the report.
+* [**progress**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-progress) controls whether the progressive view is included in the report.
 
 ## OPTIONS - history:
-[**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
+* [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
 
 ## OPTIONS - colors:
-[**colors**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-colors) allows the user to select different color schemes to use for visualizing data.
+* [**colors**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-colors) allows the user to select different color schemes to use for visualizing data.
 
 ## OPTIONS - defaults:
-[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
+* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
