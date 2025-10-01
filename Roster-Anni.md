@@ -5,7 +5,7 @@ This report offers information about roster readiness for each stage of the Anni
 **Example Output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/31576d0f-5335-47e5-b187-6dca3fa62945" />
 
-This report shows stats for each of the required / recommended toons for each of the six sections of Annihilation Raids.
+This report shows stats for each of the required / recommended toons for each section of the Annihilation Raids.
 * If a character hasn't been built sufficiently for the indicated difficulty, their information will be dimmed.
 * If a player doesn't have all five characters leveled sufficiently for the indicated difficulty, their name will be dimmed.
 * Report will be divided by Strike Team and Left / Right if Strike Teams have been defined using [_**/alliance strike_team**_](https://github.com/fatcat4096/MSF2CSV/wiki/Alliance-Strike_Team)
