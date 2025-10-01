@@ -18,15 +18,16 @@ _Members with **NOT_AVAIL** are listed separately in the Summary Status. Members
 
 ***
 
-## PLEASE NOTE:
-_**/roster refresh**_ typically does NOT need to be explicitly called. MSF RosterBot will automatically call _**/roster refresh**_ if data used for a _**/roster**_ report is older than 24 hours (stale).
+**PLEASE NOTE:**
 
-When this occurs, the system will display the requested report using the original (stale) data, run _**/roster refresh**_, and then update the graphic with fresh data.
+This command typically does **NOT** need to be explicitly called. MSF RosterBot will automatically call [_**/roster refresh**_](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh) if data used for a [_**/roster**_](https://github.com/fatcat4096/MSF2CSV/wiki/Using-Roster-Commands) report is older than 24 hours (stale).
+
+When this occurs, the system will display the requested report using the original (stale) data, run [_**/roster refresh**_](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Refresh), and then update the graphic with fresh data.
 
 **Example of auto-refresh:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c0cea5d5-b19e-48be-be31-64ef48511e6c" />
 
 ***
 
-## OPTIONAL ARGS - show_old:
-[**show_old**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old) controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete.
+## OPTIONS - show_old
+* [**show_old**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old) controls how the roster refresh summary is displayed after _**/roster refresh**_ is complete.
