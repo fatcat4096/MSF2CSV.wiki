@@ -12,10 +12,10 @@ This report shows stats for each of the required / recommended toons for each of
 
 ***
 
-## OPTIONAL ARGS - which_members:
+## OPT. ARGS - which_members:
 [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-which_members) controls whether the progressive view is included in the report.
 
-## OPTIONAL ARGS - choose_info:
+## OPT. ARGS - choose_info:
 [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
 
 ## OPT. ARGS - difficulty:
