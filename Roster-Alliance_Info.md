@@ -7,7 +7,7 @@ This report is a top level view of all alliance members.
 
 Any known Discord IDs are shown underneath the corresponding names. MSF RosterBot makes note of a player's Discord Name and ID when they use [**_/alliance link_**](https://github.com/fatcat4096/MSF2CSV/wiki/Alliance-Link) and uses this connection to determine whether certain [_**/alliance**_](https://github.com/fatcat4096/MSF2CSV/wiki/Using-Alliance-Commands) commands (which are only available to Captains and Leaders) may be used.
 
-_(Captains and Leaders can manually associate a player's in-game with a Discord user's name using the [**/alliance set_discord**](https://github.com/fatcat4096/MSF2CSV/wiki/Alliance-Set_Discord) command.)_
+_(Captains and Leaders can manually associate a player's in-game name with a Discord user via the [**/alliance set_discord**](https://github.com/fatcat4096/MSF2CSV/wiki/Alliance-Set_Discord) command.)_
 
 ***
 
