@@ -14,19 +14,19 @@ This report shows stats for each of the required / recommended toons for each se
 ***
 
 ## OPTIONS - which_members
-* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
+* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
 
 ## OPTIONS - choose_info
-* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls which statistics are included in the report output.
+* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls which statistics are included in the report output.
 
-## OPTIONS - difficulty:
-* [**difficulty**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-difficulty) specifies the raid difficulty selected in game; this controls min gear tier and ISO required.
+## OPTIONS - difficulty
+* [**difficulty**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-difficulty) specifies the raid difficulty selected in game; this controls min gear tier and ISO required.
 
 ## OPTIONS - history
-* [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
+* [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls whether historical context is included in the report.
 
 ## OPTIONS - other_opts
-* [**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-other_opts) allows the user to specify additional options that control output formatting.
+* [**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-other_opts) allows the user to specify additional options that control output formatting.
 
 ## OPTIONS - defaults
-* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
+* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
