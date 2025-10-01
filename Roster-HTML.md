@@ -12,11 +12,11 @@ Click on the down arrow to download these files and view/use them on your comput
 **Example Output:**
 > <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e9a48109-e91e-40f6-881f-16a11baf3e76" />
 
-Once downloaded, open the HTML file in any browser to view:
-* The first tab contains the requested report
-* The second tab includes the **Roster Analysis**
-* The third tab includes the **Alliance Info**
-* The fourth tab includes **By Char** info for every character referenced in the report.
+Once downloaded, open the HTML file in any browser to view the file. Information is presented in four tabs:
+1. The requested report
+2. [**Roster Analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
+3. [**Alliance Info**](https://github.com/fatcat4096/MSF2CSV/wiki/Alliance-Info)
+4. (**By Char**)[https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By-Char] info for every character referenced in the report.
 
 Also, please note:
 * Every table is sortable by clicking on the column headers.
