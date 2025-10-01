@@ -13,28 +13,28 @@ The top view includes Actual counts, i.e. how many characters are currently at e
 ***
 
 ## OPTIONS - which_members
-* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
+* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
 
 ## OPTIONS - choose_info
-* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls which statistics are included in the report output.
+* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls which statistics are included in the report output.
 
 ## OPTIONS - max_chars
-* [**max_chars**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-max_chars) controls how many characters should be included in the output.
+* [**max_chars**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-max_chars) controls how many characters should be included in the output.
 
 ## OPTIONS - min_level
-* [**min_level**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-min_level) specifies the minimum level a character must be built to for inclusion.
+* [**min_level**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_level) specifies the minimum level a character must be built to for inclusion.
 
 ## OPTIONS - min_tier
-* [**min_tier**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-min_tier) specifies the minimum gear tier a character must be built to for inclusion.
+* [**min_tier**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_tier) specifies the minimum gear tier a character must be built to for inclusion.
 
 ## OPTIONS - min_iso
-* [**min_iso**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-min_iso) specifies the minimum ISO a character must be built to for inclusion.
+* [**min_iso**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_iso) specifies the minimum ISO a character must be built to for inclusion.
 
 ## OPTIONS - history
-* [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
+* [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls whether historical context is included in the report.
 
 ## OPTIONS - other_opts
-* [**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-other_opts) allows the user to specify additional options that control output formatting.
+* [**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-other_opts) allows the user to specify additional options that control output formatting.
 
 ## OPTIONS - defaults
-* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
+* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
