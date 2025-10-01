@@ -22,5 +22,5 @@ Dark Dimensions and Sagas also include a _**Complete?**_ column which indicates 
 
 ***
 
-## OPTIONAL ARGS - defaults:
-[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
+## OPTIONS - defaults
+* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
