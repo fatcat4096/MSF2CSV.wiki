@@ -15,6 +15,9 @@ This report shows stats for each of the required / recommended toons for each of
 ## OPTIONS - trait_name
 * [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-trait_name) allows you to specify additional traits (up to 3) to include as filters for the report.
 
+## OPTIONS - which_members
+* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
+
 ## OPTIONS - choose_info
 * [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-choose_info) controls which statistics are included in the report output.
 
@@ -32,9 +35,6 @@ This report shows stats for each of the required / recommended toons for each of
 
 ## OPTIONS - history
 * [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls whether historical context is included in the report.
-
-## OPTIONS - other_opts
-* [**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-other_opts) allows the user to specify additional options that control output formatting.
 
 ## OPTIONS - defaults
 * [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
