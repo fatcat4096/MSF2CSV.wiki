@@ -11,14 +11,14 @@ The top view includes Actual counts, i.e. how many characters are currently at e
 
 ***
 
-## OPTIONAL ARGS - progress:
+## OPTIONS - progress:
 [**progress**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-progress) controls whether the progressive view is included in the report.
 
-## OPTIONAL ARGS - history:
+## OPTIONS - history:
 [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
 
-## OPTIONAL ARGS - colors:
+## OPTIONS - colors:
 [**colors**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-colors) allows the user to select different color schemes to use for visualizing data.
 
-## OPTIONAL ARGS - defaults:
+## OPTIONS - defaults:
 [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
