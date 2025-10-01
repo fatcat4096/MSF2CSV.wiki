@@ -12,29 +12,29 @@ This report shows stats for each of the required / recommended toons for each of
 
 ***
 
-## OPT. ARGS - which_members:
+## OPTIONS - which_members:
 [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-which_members) controls whether the progressive view is included in the report.
 
-## OPT. ARGS - choose_info:
+## OPTIONS - choose_info:
 [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
 
-## OPT. ARGS - difficulty:
+## OPTIONS - difficulty:
 [**difficulty**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-difficulty) allows the user to select different color schemes to use for visualizing data.
 
-## OPT. ARGS - max_others:
+## OPTIONS - max_others:
 [**max_others**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-max_others) allows the user to save (or reset) default values in optional arguments for future use of this command.
 
-## OPT. ARGS - min_level:
+## OPTIONS - min_level:
 [**min_level**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-min_level) controls whether historical context is included in the report.
 
-## OPT. ARGS - min_tier:
+## OPTIONS - min_tier:
 [**min_tier**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-min_tier) allows the user to select different color schemes to use for visualizing data.
 
-## OPT. ARGS - history:
+## OPTIONS - history:
 [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
 
-## OPT. ARGS - other_opts:
+## OPTIONS - other_opts:
 [**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-other_opts) allows the user to select different color schemes to use for visualizing data.
 
-## OPT. ARGS - defaults:
+## OPTIONS - defaults:
 [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
