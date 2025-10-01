@@ -11,9 +11,9 @@ _(Captains and Leaders can manually associate a player's in-game name with a Dis
 
 ***
 
-## OPTIONAL ARGS - history:
-[**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the Alliance Info output.
+## OPTIONS - history:
+* [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the Alliance Info output.
 
-## OPTIONAL ARGS - defaults:
-[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
+## OPTIONS  - defaults:
+* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
 
