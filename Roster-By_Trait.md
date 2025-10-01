@@ -13,7 +13,10 @@ This report shows stats for each of the required / recommended toons for each of
 ***
 
 ## OPTIONS - trait_name
-* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-trait_name) allows you to specify additional traits (up to 3) to include as filters for the report.
+* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-trait_name) allows user to specify additional traits (up to 3) to include as filters for the report.
+
+## OPTIONS - any_or_all
+* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-any_or_all) controls whether ALL of these traits or ANY of these traits are needed to match.
 
 ## OPTIONS - which_members
 * [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
