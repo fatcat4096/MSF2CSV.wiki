@@ -18,12 +18,6 @@ The top view includes Actual counts, i.e. how many characters are currently at e
 ## OPTIONS - choose_info
 * [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-choose_info) controls which statistics are included in the report output.
 
-## OPTIONS - max_chars
-* [**max_chars**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-max_chars) controls how many characters should be included in the output.
-
-## OPTIONS - min_level
-* [**min_level**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_level) specifies the minimum level a character must be built to for inclusion.
-
 ## OPTIONS - min_tier
 * [**min_tier**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-min_tier) specifies the minimum gear tier a character must be built to for inclusion.
 
