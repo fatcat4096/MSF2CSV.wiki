@@ -15,8 +15,8 @@ Click on the down arrow to download these files and view/use them on your comput
 Once downloaded, open the HTML file in any browser to view the file. Information is presented in four tabs:
 1. The requested report
 2. [**Roster Analysis**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Analysis)
-3. [**Alliance Info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance-Info)
-4. [**By Char**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By-Char) info for every character referenced in the report.
+3. [**Alliance Info**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-Alliance_Info)
+4. [**By Char**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char) info for every character referenced in the report.
 
 Also, please note:
 * Every table is sortable by clicking on the column headers.
