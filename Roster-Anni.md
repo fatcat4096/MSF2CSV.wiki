@@ -18,7 +18,7 @@ This report shows stats for each of the required / recommended toons for each se
 ## OPTIONS - choose_info
 * [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls which statistics are included in the report output.
 
-## OPTIONS - difficulty:
+## OPTIONS - difficulty
 * [**difficulty**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-difficulty) specifies the raid difficulty selected in game; this controls min gear tier and ISO required.
 
 ## OPTIONS - history
