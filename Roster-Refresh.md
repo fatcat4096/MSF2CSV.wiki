@@ -30,4 +30,4 @@ When this occurs, the system will display the requested report using the origina
 ***
 
 ## OPTIONS - show_old
-* [**show_old**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-show_old) controls how the summary is displayed after refresh is complete.
+* [**show_old**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-show_old) controls how the summary is displayed after refresh is complete.
