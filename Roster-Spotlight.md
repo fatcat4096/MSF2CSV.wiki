@@ -13,20 +13,20 @@ This report shows stats for each of the required / recommended toons for each of
 
 ***
 
-## OPTIONAL ARGS - which_members:
-[**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-which_members) controls whether the progressive view is included in the report.
+## OPTIONS - which_members
+* [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
 
-## OPTIONAL ARGS - choose_info:
-[**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
+## OPTIONS - choose_info
+* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls which statistics are included in the report output.
 
-## OPTIONAL ARGS - difficulty:
-[**difficulty**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-difficulty) allows the user to select different color schemes to use for visualizing data.
+## OPTIONS - difficulty:
+* [**difficulty**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-difficulty) specifies the raid difficulty selected in game; this controls min gear tier and ISO required.
 
-## OPTIONAL ARGS - history:
-[**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
+## OPTIONS - history
+* [**history**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-history) controls whether historical context is included in the report.
 
-## OPTIONAL ARGS - other_opts:
-[**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-other_opts) allows the user to select different color schemes to use for visualizing data.
+## OPTIONS - other_opts
+* [**other_opts**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-other_opts) allows the user to specify additional options that control output formatting.
 
-## OPTIONAL ARGS - defaults:
-[**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
+## OPTIONS - defaults
+* [**defaults**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONAL-ARGS-%E2%80%90-defaults) allows the user to save (or reset) default values in optional arguments for future use of this command.
