@@ -9,8 +9,8 @@ This report is a catch-all format, which includes options that appear in almost 
 ***
 
 > **NOTE:** This report is really not useful without additional filters / arguments / options specified to limit the amount of information being returned. In most cases, another command with a more specific report is available and should be used.
-
-Without at least a few options specified, the graphics being generated are huge and not particularly useful. As such, MSF RosterBot requires at least three options to be specified for this command to be used.
+>
+> Without at least a few options specified, the graphics being generated are huge and not particularly useful. As such, MSF RosterBot requires at least three options to be specified for this command to be used.
 
 ***
 
