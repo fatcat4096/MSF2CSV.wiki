@@ -17,7 +17,7 @@ This report shows stats for each of the required / recommended toons for each se
 * [**which_members**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-which_members) controls which members will be included in a report or how they should be sorted.
 
 ## OPTIONS - choose_info
-* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-history) controls which statistics are included in the report output.
+* [**choose_info**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-choose_info) controls which statistics are included in the report output.
 
 ## OPTIONS - difficulty
 * [**difficulty**](https://github.com/fatcat4096/MSF2CSV/wiki/OPTIONS-%E2%80%90-difficulty) specifies the raid difficulty selected in game; this controls min gear tier and ISO required.
