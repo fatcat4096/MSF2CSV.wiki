@@ -20,5 +20,5 @@ Once downloaded, open the HTML file in any browser to view the file. Information
 
 Also, please note:
 * Every table is sortable by clicking on the column headers.
-* Clicking on the image of a character in the report will take you directly to the Character's info on the By Char tab
+* Clicking on the image of a character in the report will take you directly to the Character's info on the [**By Char**](https://github.com/fatcat4096/MSF2CSV/wiki/Roster-By_Char) tab
 * Hovering over Power information on the original report shows additional stats in the tooltip
